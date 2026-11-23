@@ -18,7 +18,6 @@ import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.flowOn
-import kotlinx.coroutines.launch
 import ru.serg.model.Coordinates
 
 class LocationDataSource(
@@ -66,11 +65,11 @@ class LocationDataSource(
             }
 
             val request = LocationRequest.Builder(
-                Priority.PRIORITY_HIGH_ACCURACY,
+                Priority.PRIORITY_BALANCED_POWER_ACCURACY,
                 1L
             )
-                .setWaitForAccurateLocation(true)
-                .setMaxUpdateAgeMillis(1L)
+                .setWaitForAccurateLocation(false)
+                .apply { if (isOneTimeRequest) setMaxUpdates(1) }
                 .build()
 
             Log.e(this::class.simpleName, "Passed to location callback")
@@ -78,14 +77,14 @@ class LocationDataSource(
                 override fun onLocationResult(result: LocationResult) {
                     Log.e(this::class.simpleName, "Entered callback")
                     super.onLocationResult(result)
-                    result.locations
-                    result.lastLocation?.let { location ->
-                        Log.e(this::class.simpleName, "Got location $location")
-                        launch {
-                            send(Coordinates(location.latitude, location.longitude))
-                        }
-                        if (isOneTimeRequest) client.removeLocationUpdates(this)
-                    } ?: throw LocationService.LocationException(message = "No location data")
+                    val location = result.lastLocation
+                    if (location == null) {
+                        close(LocationService.LocationException(message = "No location data"))
+                        return
+                    }
+                    Log.e(this::class.simpleName, "Got location $location")
+                    trySend(Coordinates(location.latitude, location.longitude))
+                    if (isOneTimeRequest) client.removeLocationUpdates(this)
                     Log.e(this::class.simpleName, "Finished callback")
                 }
             }

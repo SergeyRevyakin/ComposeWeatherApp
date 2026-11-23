@@ -1,0 +1,233 @@
+<resources>
+    <!--    Common-->
+    <string name="app_name" translatable="false">Serg Weather</string>
+    <string name="no_connection">Tidak Ada Koneksi Internet</string>
+    <string name="not_able_to_fetch">Tidak dapat mengambil data dari server\n Silakan coba lagi nanti</string>
+    <string name="exception_details">Detail kesalahan %1$s</string>
+    <string name="now">sekarang</string>
+    <string name="refresh">Perbarui</string>
+
+    <string name="connection_restored">Koneksi Dipulihkan!</string>
+    <string name="no_network_connection">Tidak Ada Koneksi Jaringan!</string>
+
+    <string name="last_updated_value">Terakhir diperbarui: %1$s</string>
+
+    <string name="today_value">Hari ini %1$s</string>
+    <string name="yesterday_value">Kemarin %1$s</string>
+
+    <string name="enter_city_name">Masukkan nama kota atau tempat</string>
+    <string name="eg_city_name">mis. London</string>
+
+    <string name="weather_in">Cuaca di</string>
+
+    <string name="no_weather_data_available">Tidak ada data cuaca tersedia</string>
+    <string name="please_allow_us_to_get_location_access">Izinkan kami untuk mengakses lokasi</string>
+    <string name="click_here_to_change_it_in_settings">Klik di sini untuk mengubahnya di pengaturan</string>
+    <string name="or_find_city_manually">Atau cari kota secara manual</string>
+
+    <string name="how_often_update_weather_data">Seberapa sering memperbarui data cuaca?</string>
+    <string name="weather_will_be_updated_every_value">Cuaca akan diperbarui setiap %1$d jam</string>
+
+    <string name="look_for_the_place">Cari tempat</string>
+    <string name="favourite_places">Tempat favorit</string>
+    <string name="are_you_looking_for_one_of_this">Apakah Anda mencari salah satu dari ini?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Kami tidak dapat menampilkan cuaca</string>
+    <string name="error_check_connection_or_try_again_later">Periksa koneksi internet atau coba lagi nanti</string>
+    <string name="error_no_results_found">Tidak ada hasil ditemukan</string>
+
+    <string name="starts_at">Mulai pada</string>
+    <string name="end_at">Berakhir pada</string>
+
+    <string name="feels_like">Terasa seperti: %1$s</string>
+    <string name="precipitation_probability">Probabilitas curah hujan: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Pengaturan</string>
+    <string name="use_dark_mode">Gunakan mode gelap</string>
+    <string name="app_language">Bahasa aplikasi</string>
+    <string name="choose_app_language">Pilih bahasa untuk antarmuka aplikasi</string>
+    <string name="app_can_send_you_notifications">Sekarang aplikasi dapat mengirim notifikasi</string>
+    <string name="app_can_not_send_you_notifications">Sekarang aplikasi tidak dapat mengirim notifikasi</string>
+    <string name="tap_to_turn_it_on">Ketuk jika Anda ingin mematikannya</string>
+    <string name="tap_to_turn_it_off">Ketuk jika Anda ingin menyalakannya</string>
+    <string name="update_weather_in_background">Perbarui cuaca di latar belakang</string>
+    <string name="allow_get_updates_consumes_traffic">Izinkan peta mendapatkan data tentang cuaca di latar belakang. Ini akan menggunakan beberapa lalu lintas jaringan</string>
+    <string name="location_is_on">Saat ini aplikasi memiliki akses ke lokasi perangkat Anda</string>
+    <string name="location_is_off">Saat ini aplikasi tidak memiliki akses ke lokasi perangkat Anda</string>
+    <string name="fetch_weather_every_morning">Ambil cuaca setiap pagi</string>
+    <string name="show_notifications_when_updated">Tampilkan notifikasi cuaca saat menerima pembaruan</string>
+    <string name="show_widget_settings">Tampilkan pengaturan widget</string>
+    <string name="settings_current_app_version">Versi aplikasi: %1$s</string>
+    <string name="show_alerts">Peringatan cuaca</string>
+    <string name="show_alerts_desc">Tampilkan peringatan cuaca ekstrem di layar utama</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Pengaturan widget</string>
+    <string name="widget_settings_color">Warna widget</string>
+    <string name="pick_color">Pilih warna</string>
+    <string name="enter_color_code">Masukkan kode warna</string>
+    <string name="color_code_format">Dalam format XXXXX</string>
+    <string name="widget_settings_preview">Pratinjau widget</string>
+    <string name="widget_settings_big_font_size">Ukuran teks utama widget</string>
+    <string name="widget_settings_small_font_size">Ukuran teks info tambahan widget</string>
+    <string name="widget_settings_system_data_label">Tampilkan data sistem</string>
+    <string name="widget_settings_system_data_desc">Opsi ini menampilkan waktu terakhir saat data cuaca diambil dan widget diperbarui.\nIni mungkin membantu memahami apakah widget bekerja dengan benar atau tidak</string>
+    <string name="widget_settings_weather_changes_label">Tampilkan peringatan perubahan cuaca</string>
+    <string name="widget_settings_weather_changes_desc">Memberi tahu Anda tentang hujan, salju, atau badai petir dalam satu jam ke depan</string>
+    <string name="widget_settings_bottom_padding">Ruang antar baris</string>
+    <string name="widget_settings_icon_size">Ukuran ikon cuaca</string>
+    <string name="widget_settings_bad_weather_example">Hujan lebat</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Satuan pengukuran</string>
+
+    <string name="units_metric_title">Metrik</string>
+    <string name="units_imperial_title">Imperial</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Suhu dalam Celsius, kecepatan angin dalam meter/detik</string>
+    <string name="units_imperial_description">Suhu dalam Fahrenheit dan kecepatan angin dalam mil/jam</string>
+    <string name="units_kelvin_description">Suhu dalam Kelvin dan kecepatan angin dalam meter/detik</string>
+
+    <string name="units_metric_degrees" translatable="false">℃</string>
+    <string name="units_imperial_degrees" translatable="false">℉</string>
+    <string name="units_kelvin_degrees" translatable="false">K</string>
+
+    <string name="units_metric_wind_speed">m/d</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/d</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">Indeks UV: %1$s</string>
+    <string name="ultraviolet_index">Indeks ultraviolet</string>
+    <string name="uvi_low">Rendah</string>
+    <string name="uvi_moderate">Sedang</string>
+    <string name="uvi_high">Tinggi</string>
+    <string name="uvi_very_high">Sangat tinggi</string>
+    <string name="uvi_extreme">Ekstrem</string>
+
+    <string name="uiv_low_description">Bahaya rendah dari sinar UV matahari untuk orang rata-rata</string>
+    <string name="uiv_moderate_description">Risiko sedang dari paparan sinar matahari tanpa perlindungan</string>
+    <string name="uiv_high_description">Risiko tinggi dari paparan sinar matahari tanpa perlindungan. Perlindungan terhadap kerusakan kulit dan mata diperlukan</string>
+    <string name="uiv_very_high_description">Risiko sangat tinggi dari paparan sinar matahari tanpa perlindungan. Ambil tindakan pencegahan ekstra karena kulit dan mata yang tidak terlindungi akan rusak dan dapat terbakar dengan cepat</string>
+    <string name="uiv_extreme_description">Risiko ekstrem dari paparan sinar matahari tanpa perlindungan. Ambil semua tindakan pencegahan karena kulit dan mata yang tidak terlindungi dapat terbakar dalam hitungan menit</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Kualitas udara: %1$s</string>
+    <string name="aqi_good">Baik</string>
+    <string name="aqi_fair">Cukup</string>
+    <string name="aqi_moderate">Sedang</string>
+    <string name="aqi_poor">Buruk</string>
+    <string name="aqi_very_poor">Sangat buruk</string>
+
+    <string name="aqi_eu_index_1">Baik</string>
+    <string name="aqi_eu_index_2">Cukup</string>
+    <string name="aqi_eu_index_3">Sedang</string>
+    <string name="aqi_eu_index_4">Buruk</string>
+    <string name="aqi_eu_index_5">Sangat buruk</string>
+    <string name="aqi_eu_index_6">Sangat buruk sekali</string>
+    <string name="aqi_eu_index_unknown">Tidak diketahui</string>
+    <string name="aqi_eu_general_pop_desc_1">Kualitas udara baik. Nikmati aktivitas luar ruangan Anda seperti biasa</string>
+    <string name="aqi_eu_general_pop_desc_2">Nikmati aktivitas luar ruangan Anda seperti biasa</string>
+    <string name="aqi_eu_general_pop_desc_3">Nikmati aktivitas luar ruangan Anda seperti biasa</string>
+    <string name="aqi_eu_general_pop_desc_4">Pertimbangkan untuk mengurangi aktivitas intens di luar ruangan, jika Anda mengalami gejala seperti mata perih, batuk, atau sakit tenggorokan</string>
+    <string name="aqi_eu_general_pop_desc_5">Pertimbangkan untuk mengurangi aktivitas intens di luar ruangan, jika Anda mengalami gejala seperti mata perih, batuk, atau sakit tenggorokan	</string>
+    <string name="aqi_eu_general_pop_desc_6">Kurangi aktivitas fisik di luar ruangan.	</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Kualitas udara baik. Nikmati aktivitas luar ruangan Anda seperti biasa</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Nikmati aktivitas luar ruangan Anda seperti biasa</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Pertimbangkan untuk mengurangi aktivitas luar ruangan yang intens, jika Anda mengalami gejala</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Pertimbangkan untuk mengurangi aktivitas fisik, terutama di luar ruangan, terutama jika Anda mengalami gejala</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Kurangi aktivitas fisik, terutama di luar ruangan, terutama jika Anda mengalami gejala</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Hindari aktivitas fisik di luar ruangan</string>
+
+    <string name="aqi_index">Indeks kualitas udara</string>
+    <string name="aqi_general_population">Populasi umum</string>
+    <string name="aqi_sensitive_population">Populasi sensitif</string>
+    <string name="aqi_based_on_eu_calc">Diskalakan dengan Indeks Kualitas Udara Eropa, klik untuk info lebih lanjut</string>
+    <string name="aqi_eu_link" translatable="false">https://airindex.eea.europa.eu/AQI/index.html#</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Nitrogen dioksida</string>
+    <string name="aqi_no2_link">https://en.wikipedia.org/wiki/Nitrogen_dioxide</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozon</string>
+    <string name="aqi_o3_link">https://en.wikipedia.org/wiki/Ozone</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Sulfur dioksida</string>
+    <string name="aqi_so2_link">https://en.wikipedia.org/wiki/Sulfur_dioxide</string>
+    <string name="aqi_pm25">Konsentrasi PM2.5</string>
+    <string name="aqi_pm25_desc">Partikel halus</string>
+    <string name="aqi_pm25_link">https://en.wikipedia.org/wiki/Particulates</string>
+    <string name="aqi_pm10">Konsentrasi PM10</string>
+    <string name="aqi_pm10_desc">Partikel kasar</string>
+    <string name="aqi_pm10_link">https://en.wikipedia.org/wiki/Particulates#Size,_shape,_and_solubility_matter</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Perubahan cuaca diperkirakan: %1$s</string>
+    <string name="widget_last_updated">Terakhir diperbarui %1$s</string>
+    <string name="widget_last_recomposition">Gambar ulang terakhir %1$s</string>
+
+    <string name="local_time">Waktu lokal: %1$s</string>
+
+    <string name="wind">Angin</string>
+    <string name="humidity">Kelembaban</string>
+    <string name="pressure">Tekanan</string>
+    <string name="wind_value">Kecepatan angin: %1$.1f %2$s</string>
+    <string name="humidity_value">Kelembaban: %1$d%%</string>
+    <string name="pressure_value">Tekanan: %1$d</string>
+    <string name="precipitation_probability_value">Probabilitas curah hujan: %1$d%%</string>
+    <string name="precipitation_amount_value">Jumlah curah hujan: %1$dmm</string>
+
+    <string name="sunrise">Matahari terbit</string>
+
+    <string name="morning_value">Pagi: %1$.0f%2$s</string>
+    <string name="day_value">Siang: %1$.0f%2$s</string>
+    <string name="evening_value">Sore: %1$.0f%2$s</string>
+    <string name="night_value">Malam: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Maks harian: %1$.0f%2$s</string>
+    <string name="daily_min_value">Min harian: %1$.0f%2$s</string>
+    <string name="feels_max_value">Terasa maks: %1$.0f%2$s</string>
+    <string name="feels_min_value">Terasa min: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Matahari terbit: %1$s</string>
+    <string name="sunset_value">Matahari terbenam: %1$s</string>
+
+    <string name="hourly">Per jam</string>
+    <string name="daily">Harian</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Selamat datang</string>
+    <string name="search_city">Cari tempat berdasarkan namanya</string>
+    <string name="turn_on_geolocation">Aktifkan geolokasi</string>
+    <string name="welcome_desc_breaks" translatable="false">%2$s%3$s
+    </string>
+    <string name="welcome_desc">Selamat datang di Aplikasi Cuaca Serg\n\nKami memiliki dua opsi berbeda untuk mendapatkan data cuaca
+        \n\nOpsi pertama adalah memasukkan nama tempat yang Anda minati.
+        \n\nOpsi kedua adalah membiarkan aplikasi memeriksa posisi geografis perangkat Anda. Ini bisa lebih tepat daripada yang sebelumnya
+    </string>
+    <string name="welc_app">Selamat datang di Aplikasi Cuaca Serg\n\nKami memiliki dua opsi berbeda untuk mendapatkan data cuaca\n\n</string>
+    <string name="welc_f">adalah memasukkan nama tempat yang Anda minati.\n\n</string>
+    <string name="welc_s">adalah membiarkan aplikasi memeriksa posisi geografis perangkat Anda. Ini bisa lebih tepat daripada yang sebelumnya</string>
+    <string name="first">Pertama </string>
+    <string name="second">Kedua </string>
+
+    <string name="degree_sign" translatable="false">°</string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Ikon cuaca</string>
+    <string name="accessibility_desc_search_icon">Cari</string>
+    <string name="accessibility_desc_settings_icon">Pengaturan</string>
+    <string name="accessibility_desc_thermometer_icon">Pengaturan</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Tambahkan ke favorit</string>
+    <string name="accessibility_desc_delete_favourite_icon">Hapus favorit</string>
+    <string name="accessibility_desc_clear_field_icon">Hapus kolom</string>
+    <string name="accessibility_desc_position_icon">Posisi</string>
+    <string name="accessibility_desc_info_icon">Info</string>
+    <string name="accessibility_desc_description_icon">Ikon Deskripsi</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Pemilihan Bahasa</string>
+    <string name="language_system">Bawaan sistem</string>
+</resources>

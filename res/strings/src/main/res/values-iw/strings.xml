@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="not_able_to_fetch">غير قادر على جلب البيانات من الخادم\n يرجى المحاولة لاحقاً</string>
+    <string name="exception_details">تفاصيل الخطأ %1$s</string>
+    <string name="now">الآن</string>
+    <string name="refresh">تحديث</string>
+
+    <string name="connection_restored">تم استعادة الاتصال!</string>
+    <string name="no_network_connection">لا يوجد اتصال بالشبكة!</string>
+
+    <string name="last_updated_value">آخر تحديث: %1$s</string>
+
+    <string name="today_value">اليوم %1$s</string>
+    <string name="yesterday_value">أمس %1$s</string>
+
+    <string name="enter_city_name">أدخل اسم المدينة أو المكان</string>
+    <string name="eg_city_name">مثال: لندن</string>
+
+    <string name="weather_in">الطقس في</string>
+
+    <string name="no_weather_data_available">لا تتوفر بيانات الطقس</string>
+    <string name="please_allow_us_to_get_location_access">يرجى السماح لنا بالوصول إلى الموقع</string>
+    <string name="click_here_to_change_it_in_settings">انقر هنا لتغييره في الإعدادات</string>
+    <string name="or_find_city_manually">أو ابحث عن المدينة يدوياً</string>
+
+    <string name="how_often_update_weather_data">كم مرة يتم تحديث بيانات الطقس؟</string>
+    <string name="weather_will_be_updated_every_value">سيتم تحديث الطقس كل %1$d ساعة</string>
+
+    <string name="look_for_the_place">البحث عن المكان</string>
+    <string name="favourite_places">الأماكن المفضلة</string>
+    <string name="are_you_looking_for_one_of_this">هل تبحث عن واحد من هذه؟</string>
+
+    <string name="error_we_cant_show_you_a_weather">لا يمكننا عرض الطقس</string>
+    <string name="error_check_connection_or_try_again_later">تحقق من اتصال الإنترنت أو حاول مرة أخرى لاحقاً</string>
+    <string name="error_no_results_found">لم يتم العثور على نتائج</string>
+
+    <string name="starts_at">يبدأ في</string>
+    <string name="end_at">ينتهي في</string>
+
+    <string name="feels_like">يبدو كـ: %1$s</string>
+    <string name="precipitation_probability">احتمال هطول الأمطار: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">الإعدادات</string>
+    <string name="use_dark_mode">استخدام الوضع الداكن</string>
+    <string name="app_language">שפת האפליקציה</string>
+    <string name="choose_app_language">בחר את השפה לממשק האפליקציה</string>
+    <string name="app_can_send_you_notifications">يمكن للتطبيق الآن إرسال إشعارات لك</string>
+    <string name="app_can_not_send_you_notifications">لا يمكن للتطبيق الآن إرسال إشعارات لك</string>
+    <string name="tap_to_turn_it_on">اضغط لإيقاف التشغيل</string>
+    <string name="tap_to_turn_it_off">اضغط للتشغيل</string>
+    <string name="update_weather_in_background">تحديث الطقس في الخلفية</string>
+    <string name="allow_get_updates_consumes_traffic">السماح للتطبيق بالحصول على بيانات حول الطقس في الخلفية. سيستهلك هذا بعض البيانات</string>
+    <string name="location_is_on">التطبيق حالياً لديه حق الوصول إلى موقع جهازك</string>
+    <string name="location_is_off">التطبيق حالياً ليس لديه حق الوصول إلى موقع جهازك</string>
+    <string name="fetch_weather_every_morning">جلب الطقس كل صباح</string>
+    <string name="show_notifications_when_updated">إظهار إشعارات الطقس عند تلقي التحديث</string>
+    <string name="show_widget_settings">إظهار إعدادات الأداة</string>
+    <string name="settings_current_app_version">إصدار التطبيق: %1$s</string>
+    <string name="show_alerts">تنبيهات الطقس</string>
+    <string name="show_alerts_desc">إظهار تنبيهات الطقس القاسي على الشاشة الرئيسية</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">إعدادات الأداة</string>
+    <string name="widget_settings_color">لون الأداة</string>
+    <string name="pick_color">اختر اللون</string>
+    <string name="enter_color_code">أدخل رمز اللون</string>
+    <string name="color_code_format">بتنسيق XXXXX</string>
+    <string name="widget_settings_preview">معاينة الأداة</string>
+    <string name="widget_settings_big_font_size">حجم النص الرئيسي للأداة</string>
+    <string name="widget_settings_small_font_size">حجم نص المعلومات الإضافية للأداة</string>
+    <string name="widget_settings_system_data_label">إظهار بيانات النظام</string>
+    <string name="widget_settings_system_data_desc">يعرض هذا الخيار آخر مرة تم فيها جلب بيانات الطقس وتحديث الأداة.\nقد يساعد ذلك في فهم ما إذا كانت الأداة تعمل بشكل صحيح أم لا</string>
+    <string name="widget_settings_weather_changes_label">إظهار تحذيرات تغيرات الطقس</string>
+    <string name="widget_settings_weather_changes_desc">تنبيهك حول المطر أو الثلج أو العاصفة الرعدية في الساعة التالية</string>
+    <string name="widget_settings_bottom_padding">المسافة بين الأسطر</string>
+    <string name="widget_settings_icon_size">حجم أيقونة الطقس</string>
+    <string name="widget_settings_bad_weather_example">أمطار غزيرة</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">وحدات القياس</string>
+
+    <string name="units_metric_title">متري</string>
+    <string name="units_imperial_title">إمبراطوري</string>
+    <string name="units_kelvin_title">كلفن</string>
+
+    <string name="units_metric_description">درجة الحرارة بالسيليزية، سرعة الرياح بالمتر/ثانية</string>
+    <string name="units_imperial_description">درجة الحرارة بالفهرنهايت وسرعة الرياح بالميل/ساعة</string>
+    <string name="units_kelvin_description">درجة الحرارة بالكلفن وسرعة الرياح بالمتر/ثانية</string>
+
+    <string name="units_metric_wind_speed">م/ث</string>
+    <string name="units_imperial_wind_speed">ميل/ساعة</string>
+    <string name="units_kelvin_wind_speed">م/ث</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">مؤشر الأشعة فوق البنفسجية: %1$s</string>
+    <string name="ultraviolet_index">مؤشر الأشعة فوق البنفسجية</string>
+    <string name="uvi_low">منخفض</string>
+    <string name="uvi_moderate">معتدل</string>
+    <string name="uvi_high">مرتفع</string>
+    <string name="uvi_very_high">مرتفع جداً</string>
+    <string name="uvi_extreme">شديد</string>
+
+    <string name="uiv_low_description">خطر منخفض من الأشعة فوق البنفسجية للشمس بالنسبة للشخص العادي</string>
+    <string name="uiv_moderate_description">خطر معتدل من الضرر الناتج عن التعرض للشمس بدون حماية</string>
+    <string name="uiv_high_description">خطر كبير من الضرر الناتج عن التعرض للشمس بدون حماية. الحماية من تلف الجلد والعين مطلوبة</string>
+    <string name="uiv_very_high_description">خطر كبير جداً من الضرر الناتج عن التعرض للشمس بدون حماية. اتخذ احتياطات إضافية لأن الجلد والعيون غير المحمية ستتضرر ويمكن أن تحترق بسرعة</string>
+    <string name="uiv_extreme_description">خطر شديد من الضرر الناتج عن التعرض للشمس بدون حماية. اتخذ جميع الاحتياطات لأن الجلد والعيون غير المحمية يمكن أن تحترق في دقائق</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">جودة الهواء: %1$s</string>
+    <string name="aqi_good">جيد</string>
+    <string name="aqi_fair">مقبول</string>
+    <string name="aqi_moderate">معتدل</string>
+    <string name="aqi_poor">سيئ</string>
+    <string name="aqi_very_poor">سيئ جداً</string>
+
+    <string name="aqi_eu_index_1">جيد</string>
+    <string name="aqi_eu_index_2">مقبول</string>
+    <string name="aqi_eu_index_3">معتدل</string>
+    <string name="aqi_eu_index_4">سيئ</string>
+    <string name="aqi_eu_index_5">سيئ جداً</string>
+    <string name="aqi_eu_index_6">سيئ للغاية</string>
+    <string name="aqi_eu_index_unknown">غير معروف</string>
+    <string name="aqi_eu_general_pop_desc_1">جودة الهواء جيدة. استمتع بأنشطتك المعتادة في الهواء الطلق</string>
+    <string name="aqi_eu_general_pop_desc_2">استمتع بأنشطتك المعتادة في الهواء الطلق</string>
+    <string name="aqi_eu_general_pop_desc_3">استمتع بأنشطتك المعتادة في الهواء الطلق</string>
+    <string name="aqi_eu_general_pop_desc_4">فكر في تقليل الأنشطة المكثفة في الهواء الطلق، إذا كنت تعاني من أعراض مثل ألم العين أو السعال أو التهاب الحلق</string>
+    <string name="aqi_eu_general_pop_desc_5">فكر في تقليل الأنشطة المكثفة في الهواء الطلق، إذا كنت تعاني من أعراض مثل ألم العين أو السعال أو التهاب الحلق</string>
+    <string name="aqi_eu_general_pop_desc_6">قلل الأنشطة البدنية في الهواء الطلق</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">جودة الهواء جيدة. استمتع بأنشطتك المعتادة في الهواء الطلق</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">استمتع بأنشطتك المعتادة في الهواء الطلق</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">فكر في تقليل الأنشطة المكثفة في الهواء الطلق، إذا كنت تعاني من أعراض</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">فكر في تقليل الأنشطة البدنية، خاصة في الهواء الطلق، إذا كنت تعاني من أعراض</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">قلل الأنشطة البدنية، خاصة في الهواء الطلق، إذا كنت تعاني من أعراض</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">تجنب الأنشطة البدنية في الهواء الطلق</string>
+
+    <string name="aqi_index">مؤشر جودة الهواء</string>
+    <string name="aqi_general_population">عامة السكان</string>
+    <string name="aqi_sensitive_population">السكان الحساسون</string>
+    <string name="aqi_based_on_eu_calc">مقياس بمؤشر جودة الهواء الأوروبي، انقر لمزيد من المعلومات</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">ثاني أكسيد النيتروجين</string>
+    <string name="aqi_no2_link">https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D9%86%D9%8A_%D8%A3%D9%83%D8%B3%D9%8A%D8%AF_%D8%A7%D9%84%D9%86%D9%8A%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D9%86</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">الأوزون</string>
+    <string name="aqi_o3_link">https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B2%D9%88%D9%86</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">ثاني أكسيد الكبريت</string>
+    <string name="aqi_so2_link">https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D9%86%D9%8A_%D8%A3%D9%83%D8%B3%D9%8A%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%8A%D8%AA</string>
+    <string name="aqi_pm25">تركيز PM2.5</string>
+    <string name="aqi_pm25_desc">جسيمات دقيقة</string>
+    <string name="aqi_pm25_link">https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%8A%D9%85_%D8%AF%D9%82%D9%8A%D9%82</string>
+    <string name="aqi_pm10">تركيز PM10</string>
+    <string name="aqi_pm10_desc">جسيمات خشنة</string>
+    <string name="aqi_pm10_link">https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%8A%D9%85_%D8%AF%D9%82%D9%8A%D9%82</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">تغيرات الطقس المتوقعة: %1$s</string>
+    <string name="widget_last_updated">آخر تحديث %1$s</string>
+    <string name="widget_last_recomposition">آخر إعادة رسم %1$s</string>
+
+    <string name="local_time">الوقت المحلي: %1$s</string>
+
+    <string name="wind">الرياح</string>
+    <string name="humidity">الرطوبة</string>
+    <string name="pressure">الضغط</string>
+    <string name="wind_value">سرعة الرياح: %1$.1f %2$s</string>
+    <string name="humidity_value">الرطوبة: %1$d%%</string>
+    <string name="pressure_value">الضغط: %1$d</string>
+    <string name="precipitation_probability_value">احتمال هطول الأمطار: %1$d%%</string>
+    <string name="precipitation_amount_value">كمية الأمطار: %1$dمم</string>
+
+    <string name="sunrise">شروق الشمس</string>
+
+    <string name="morning_value">الصباح: %1$.0f%2$s</string>
+    <string name="day_value">النهار: %1$.0f%2$s</string>
+    <string name="evening_value">المساء: %1$.0f%2$s</string>
+    <string name="night_value">الليل: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">الحد الأقصى اليومي: %1$.0f%2$s</string>
+    <string name="daily_min_value">الحد الأدنى اليومي: %1$.0f%2$s</string>
+    <string name="feels_max_value">أقصى إحساس: %1$.0f%2$s</string>
+    <string name="feels_min_value">أدنى إحساس: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">شروق الشمس: %1$s</string>
+    <string name="sunset_value">غروب الشمس: %1$s</string>
+
+    <string name="hourly">كل ساعة</string>
+    <string name="daily">يومي</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">مرحباً</string>
+    <string name="search_city">البحث عن مكان بالاسم</string>
+    <string name="turn_on_geolocation">تفعيل تحديد الموقع الجغرافي</string>
+    <string name="welcome_desc">مرحباً بك في تطبيق Serg Weather\n\nلدينا خياران مختلفان للحصول على بيانات الطقس
+        \n\nالأول هو إدخال اسم المكان الذي تهتم به.
+        \n\nالثاني هو السماح للتطبيق بفحص الموقع الجغرافي لجهازك. قد يكون أكثر دقة من السابق
+    </string>
+    <string name="welc_app">مرحباً بك في تطبيق Serg Weather\n\nلدينا خياران مختلفان للحصول على بيانات الطقس\n\n</string>
+    <string name="welc_f">أحدهما هو إدخال اسم المكان الذي تهتم به.\n\n</string>
+    <string name="welc_s">هو السماح للتطبيق بفحص الموقع الجغرافي لجهازك. قد يكون أكثر دقة من السابق</string>
+    <string name="first">الأول </string>
+    <string name="second">الثاني </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">أيقونة الطقس</string>
+    <string name="accessibility_desc_search_icon">بحث</string>
+    <string name="accessibility_desc_settings_icon">الإعدادات</string>
+    <string name="accessibility_desc_thermometer_icon">مقياس الحرارة</string>
+    <string name="accessibility_desc_add_to_favourite_icon">إضافة إلى المفضلة</string>
+    <string name="accessibility_desc_delete_favourite_icon">حذف المفضلة</string>
+    <string name="accessibility_desc_clear_field_icon">مسح الحقل</string>
+    <string name="accessibility_desc_position_icon">الموقع</string>
+    <string name="accessibility_desc_info_icon">معلومات</string>
+    <string name="accessibility_desc_description_icon">أيقونة الوصف</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">בחירת שפה</string>
+    <string name="language_system">ברירת מחדל של המערכת</string>
+</resources>

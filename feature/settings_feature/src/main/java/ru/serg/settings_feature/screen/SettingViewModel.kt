@@ -70,7 +70,9 @@ class SettingViewModel @Inject constructor(
     }
 
     private fun initBackgroundFetchWeatherChange() {
-        _isBackgroundFetchWeatherEnabled.value = workerManager.isWorkerSet()
+        viewModelScope.launch(kotlinx.coroutines.Dispatchers.IO) {
+            _isBackgroundFetchWeatherEnabled.value = workerManager.isWorkerSet()
+        }
     }
 
     private fun initWeatherAlertsChange() {

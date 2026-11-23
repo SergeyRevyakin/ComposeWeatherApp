@@ -9,10 +9,12 @@ import dev.shreyaspatil.permissionFlow.PermissionFlow
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.FlowPreview
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.distinctUntilChangedBy
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import ru.serg.main_pager.PagerScreenError
 import ru.serg.main_pager.PagerScreenState
@@ -27,6 +29,7 @@ import ru.serg.main_pager.use_case.RefreshWeatherUseCase
 import ru.serg.mvi_core.CoreViewModel
 import ru.serg.mvi_core.models.IEffect
 import javax.inject.Inject
+import kotlin.time.Duration.Companion.milliseconds
 
 @ExperimentalCoroutinesApi
 @HiltViewModel
@@ -55,7 +58,7 @@ class MainViewModel @Inject constructor(
 
         viewModelScope.launch {
             locationPermissionFlow.distinctUntilChangedBy { state.value.isLocationAvailable == it.grantedPermissions.isNotEmpty() }
-                .debounce(300L)
+                .debounce(300L.milliseconds)
                 .collectLatest { permissionState ->
                     sendAction(MainScreenIntent.SetLocationPermission(permissionState.grantedPermissions.isNotEmpty()))
                 }
@@ -212,10 +215,15 @@ class MainViewModel @Inject constructor(
         }
     }
 
+    private var locationFetchJob: Job? = null
+
     private fun checkLocationAndFetchWeather(): PagerScreenState {
-        viewModelScope.launch(coroutineExceptionHandler) {
-            getCurrentLocationUseCase().collectLatest {
-                getLocationWeatherUseCase(it)
+        // Several triggers (permission change, expired data, pull-to-refresh) can request
+        // a location fetch at the same time; only one may run.
+        if (locationFetchJob?.isActive != true) {
+            locationFetchJob = viewModelScope.launch(coroutineExceptionHandler) {
+                val location = getCurrentLocationUseCase().first()
+                getLocationWeatherUseCase(location)
             }
         }
 

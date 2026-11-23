@@ -1,0 +1,233 @@
+<resources>
+    <!--    Common-->
+    <string name="app_name" translatable="false">Serg Weather</string>
+    <string name="no_connection">İnternet Bağlantısı Yok</string>
+    <string name="not_able_to_fetch">Sunucudan veri alınamıyor\n Lütfen daha sonra tekrar deneyin</string>
+    <string name="exception_details">Hata detayları %1$s</string>
+    <string name="now">şimdi</string>
+    <string name="refresh">Yenile</string>
+
+    <string name="connection_restored">Bağlantı Geri Yüklendi!</string>
+    <string name="no_network_connection">Ağ Bağlantısı Yok!</string>
+
+    <string name="last_updated_value">Son güncelleme: %1$s</string>
+
+    <string name="today_value">Bugün %1$s</string>
+    <string name="yesterday_value">Dün %1$s</string>
+
+    <string name="enter_city_name">Şehir veya yer adı girin</string>
+    <string name="eg_city_name">örn. Londra</string>
+
+    <string name="weather_in">Hava durumu</string>
+
+    <string name="no_weather_data_available">Hava durumu verisi mevcut değil</string>
+    <string name="please_allow_us_to_get_location_access">Lütfen konum erişimine izin verin</string>
+    <string name="click_here_to_change_it_in_settings">Ayarlarda değiştirmek için buraya tıklayın</string>
+    <string name="or_find_city_manually">Veya şehri manuel olarak bulun</string>
+
+    <string name="how_often_update_weather_data">Hava durumu verileri ne sıklıkta güncellensin?</string>
+    <string name="weather_will_be_updated_every_value">Hava durumu her %1$d saatte bir güncellenecek</string>
+
+    <string name="look_for_the_place">Yer ara</string>
+    <string name="favourite_places">Favori yerler</string>
+    <string name="are_you_looking_for_one_of_this">Bunlardan birini mi arıyorsunuz?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Hava durumunu gösteremiyoruz</string>
+    <string name="error_check_connection_or_try_again_later">İnternet bağlantısını kontrol edin veya daha sonra tekrar deneyin</string>
+    <string name="error_no_results_found">Sonuç bulunamadı</string>
+
+    <string name="starts_at">Başlangıç</string>
+    <string name="end_at">Bitiş</string>
+
+    <string name="feels_like">Hissedilen: %1$s</string>
+    <string name="precipitation_probability">Yağış olasılığı: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Ayarlar</string>
+    <string name="use_dark_mode">Karanlık modu kullan</string>
+    <string name="app_language">Uygulama dili</string>
+    <string name="choose_app_language">Uygulama arayüzü için dil seçin</string>
+    <string name="app_can_send_you_notifications">Artık uygulama size bildirim gönderebilir</string>
+    <string name="app_can_not_send_you_notifications">Artık uygulama size bildirim gönderemiyor</string>
+    <string name="tap_to_turn_it_on">Kapatmak istiyorsanız dokunun</string>
+    <string name="tap_to_turn_it_off">Açmak istiyorsanız dokunun</string>
+    <string name="update_weather_in_background">Arka planda hava durumunu güncelle</string>
+    <string name="allow_get_updates_consumes_traffic">Haritanın arka planda hava durumu verileri almasına izin ver. Bu biraz ağ trafiği tüketecektir</string>
+    <string name="location_is_on">Şu anda uygulama cihazınızın konumuna erişebiliyor</string>
+    <string name="location_is_off">Şu anda uygulama cihazınızın konumuna erişemiyor</string>
+    <string name="fetch_weather_every_morning">Her sabah hava durumunu al</string>
+    <string name="show_notifications_when_updated">Güncelleme alındığında hava durumu bildirimlerini göster</string>
+    <string name="show_widget_settings">Widget ayarlarını göster</string>
+    <string name="settings_current_app_version">Uygulama sürümü: %1$s</string>
+    <string name="show_alerts">Hava durumu uyarıları</string>
+    <string name="show_alerts_desc">Ana ekranda aşırı hava durumu uyarılarını göster</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Widget ayarları</string>
+    <string name="widget_settings_color">Widget rengi</string>
+    <string name="pick_color">Renk seç</string>
+    <string name="enter_color_code">Renk kodunu girin</string>
+    <string name="color_code_format">XXXXX formatında</string>
+    <string name="widget_settings_preview">Widget önizlemesi</string>
+    <string name="widget_settings_big_font_size">Widget ana metin boyutu</string>
+    <string name="widget_settings_small_font_size">Widget ek bilgi metin boyutu</string>
+    <string name="widget_settings_system_data_label">Sistem verilerini göster</string>
+    <string name="widget_settings_system_data_desc">Bu seçenek, hava durumu verilerinin en son ne zaman alındığını ve widget\'ın ne zaman güncellendiğini gösterir.\nWidget\'ın doğru çalışıp çalışmadığını anlamanıza yardımcı olabilir</string>
+    <string name="widget_settings_weather_changes_label">Hava durumu değişikliği uyarılarını göster</string>
+    <string name="widget_settings_weather_changes_desc">Gelecek saat içinde yağmur, kar veya fırtına konusunda sizi uyarır</string>
+    <string name="widget_settings_bottom_padding">Satırlar arası boşluk</string>
+    <string name="widget_settings_icon_size">Hava durumu simgesi boyutu</string>
+    <string name="widget_settings_bad_weather_example">Şiddetli yağmur</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Ölçüm birimleri</string>
+
+    <string name="units_metric_title">Metrik</string>
+    <string name="units_imperial_title">İmparatorluk</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Sıcaklık Celsius cinsinden, rüzgar hızı metre/saniye cinsinden</string>
+    <string name="units_imperial_description">Sıcaklık Fahrenheit ve rüzgar hızı mil/saat cinsinden</string>
+    <string name="units_kelvin_description">Sıcaklık Kelvin ve rüzgar hızı metre/saniye cinsinden</string>
+
+    <string name="units_metric_degrees" translatable="false">℃</string>
+    <string name="units_imperial_degrees" translatable="false">℉</string>
+    <string name="units_kelvin_degrees" translatable="false">K</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">UV İndeksi: %1$s</string>
+    <string name="ultraviolet_index">Ultraviyole indeksi</string>
+    <string name="uvi_low">Düşük</string>
+    <string name="uvi_moderate">Orta</string>
+    <string name="uvi_high">Yüksek</string>
+    <string name="uvi_very_high">Çok yüksek</string>
+    <string name="uvi_extreme">Aşırı</string>
+
+    <string name="uiv_low_description">Ortalama bir kişi için Güneşin UV ışınlarından kaynaklanan düşük tehlike</string>
+    <string name="uiv_moderate_description">Korumasız güneşe maruz kalmadan kaynaklanan orta düzeyde zarar riski</string>
+    <string name="uiv_high_description">Korumasız güneşe maruz kalmadan kaynaklanan yüksek zarar riski. Cilt ve göz hasarına karşı koruma gereklidir</string>
+    <string name="uiv_very_high_description">Korumasız güneşe maruz kalmadan kaynaklanan çok yüksek zarar riski. Ekstra önlemler alın çünkü korumasız cilt ve gözler hasar görecek ve hızla yanabilir</string>
+    <string name="uiv_extreme_description">Korumasız güneşe maruz kalmadan kaynaklanan aşırı zarar riski. Tüm önlemleri alın çünkü korumasız cilt ve gözler dakikalar içinde yanabilir</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Hava kalitesi: %1$s</string>
+    <string name="aqi_good">İyi</string>
+    <string name="aqi_fair">Makul</string>
+    <string name="aqi_moderate">Orta</string>
+    <string name="aqi_poor">Kötü</string>
+    <string name="aqi_very_poor">Çok kötü</string>
+
+    <string name="aqi_eu_index_1">İyi</string>
+    <string name="aqi_eu_index_2">Makul</string>
+    <string name="aqi_eu_index_3">Orta</string>
+    <string name="aqi_eu_index_4">Kötü</string>
+    <string name="aqi_eu_index_5">Çok kötü</string>
+    <string name="aqi_eu_index_6">Son derece kötü</string>
+    <string name="aqi_eu_index_unknown">Bilinmiyor</string>
+    <string name="aqi_eu_general_pop_desc_1">Hava kalitesi iyi. Dış mekan aktivitelerinizin tadını çıkarın</string>
+    <string name="aqi_eu_general_pop_desc_2">Dış mekan aktivitelerinizin tadını çıkarın</string>
+    <string name="aqi_eu_general_pop_desc_3">Dış mekan aktivitelerinizin tadını çıkarın</string>
+    <string name="aqi_eu_general_pop_desc_4">Ağrıyan gözler, öksürük veya boğaz ağrısı gibi semptomlar yaşıyorsanız, dış mekanda yoğun aktiviteleri azaltmayı düşünün</string>
+    <string name="aqi_eu_general_pop_desc_5">Ağrıyan gözler, öksürük veya boğaz ağrısı gibi semptomlar yaşıyorsanız, dış mekanda yoğun aktiviteleri azaltmayı düşünün	</string>
+    <string name="aqi_eu_general_pop_desc_6">Dış mekanda fiziksel aktiviteleri azaltın.	</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Hava kalitesi iyi. Dış mekan aktivitelerinizin tadını çıkarın</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Dış mekan aktivitelerinizin tadını çıkarın</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Semptomlar yaşıyorsanız, yoğun dış mekan aktivitelerini azaltmayı düşünün</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Özellikle semptomlar yaşıyorsanız, fiziksel aktiviteleri, özellikle dış mekanda azaltmayı düşünün</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Özellikle semptomlar yaşıyorsanız, fiziksel aktiviteleri, özellikle dış mekanda azaltın</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Dış mekanda fiziksel aktivitelerden kaçının</string>
+
+    <string name="aqi_index">Hava kalitesi indeksi</string>
+    <string name="aqi_general_population">Genel popülasyon</string>
+    <string name="aqi_sensitive_population">Hassas popülasyonlar</string>
+    <string name="aqi_based_on_eu_calc">Avrupa Hava Kalitesi İndeksi ile ölçeklendirilmiştir, daha fazla bilgi için tıklayın</string>
+    <string name="aqi_eu_link" translatable="false">https://airindex.eea.europa.eu/AQI/index.html#</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Azot dioksit</string>
+    <string name="aqi_no2_link">https://en.wikipedia.org/wiki/Nitrogen_dioxide</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozon</string>
+    <string name="aqi_o3_link">https://en.wikipedia.org/wiki/Ozone</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Kükürt dioksit</string>
+    <string name="aqi_so2_link">https://en.wikipedia.org/wiki/Sulfur_dioxide</string>
+    <string name="aqi_pm25">PM2.5 Konsantrasyonu</string>
+    <string name="aqi_pm25_desc">İnce partiküller</string>
+    <string name="aqi_pm25_link">https://en.wikipedia.org/wiki/Particulates</string>
+    <string name="aqi_pm10">PM10 Konsantrasyonu</string>
+    <string name="aqi_pm10_desc">Kaba partikül madde</string>
+    <string name="aqi_pm10_link">https://en.wikipedia.org/wiki/Particulates#Size,_shape,_and_solubility_matter</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Hava durumu değişiklikleri bekleniyor: %1$s</string>
+    <string name="widget_last_updated">Son güncelleme %1$s</string>
+    <string name="widget_last_recomposition">Son yeniden çizim %1$s</string>
+
+    <string name="local_time">Yerel saat: %1$s</string>
+
+    <string name="wind">Rüzgar</string>
+    <string name="humidity">Nem</string>
+    <string name="pressure">Basınç</string>
+    <string name="wind_value">Rüzgar hızı: %1$.1f %2$s</string>
+    <string name="humidity_value">Nem: %1$d%%</string>
+    <string name="pressure_value">Basınç: %1$d</string>
+    <string name="precipitation_probability_value">Yağış olasılığı: %1$d%%</string>
+    <string name="precipitation_amount_value">Yağış miktarı: %1$dmm</string>
+
+    <string name="sunrise">Gün doğumu</string>
+
+    <string name="morning_value">Sabah: %1$.0f%2$s</string>
+    <string name="day_value">Gündüz: %1$.0f%2$s</string>
+    <string name="evening_value">Akşam: %1$.0f%2$s</string>
+    <string name="night_value">Gece: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Günlük maks: %1$.0f%2$s</string>
+    <string name="daily_min_value">Günlük min: %1$.0f%2$s</string>
+    <string name="feels_max_value">Hissedilen maks: %1$.0f%2$s</string>
+    <string name="feels_min_value">Hissedilen min: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Gün doğumu: %1$s</string>
+    <string name="sunset_value">Gün batımı: %1$s</string>
+
+    <string name="hourly">Saatlik</string>
+    <string name="daily">Günlük</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Hoş geldiniz</string>
+    <string name="search_city">Yeri adına göre arayın</string>
+    <string name="turn_on_geolocation">Coğrafi konumu açın</string>
+    <string name="welcome_desc_breaks" translatable="false">%2$s%3$s
+    </string>
+    <string name="welcome_desc">Serg Hava Durumu Uygulamasına Hoş Geldiniz\n\nHava durumu verilerini almak için iki farklı seçeneğimiz var
+        \n\nİlki ilgilendiğiniz yerin adını girmektir.
+        \n\nİkincisi ise uygulamanın cihazınızın coğrafi konumunu kontrol etmesine izin vermektir. Bu öncekinden daha kesin olabilir
+    </string>
+    <string name="welc_app">Serg Hava Durumu Uygulamasına Hoş Geldiniz\n\nHava durumu verilerini almak için iki farklı seçeneğimiz var\n\n</string>
+    <string name="welc_f">ilgilendiğiniz yerin adını girmektir.\n\n</string>
+    <string name="welc_s">uygulamanın cihazınızın coğrafi konumunu kontrol etmesine izin vermektir. Bu öncekinden daha kesin olabilir</string>
+    <string name="first">İlki </string>
+    <string name="second">İkincisi </string>
+
+    <string name="degree_sign" translatable="false">°</string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Hava durumu simgesi</string>
+    <string name="accessibility_desc_search_icon">Ara</string>
+    <string name="accessibility_desc_settings_icon">Ayarlar</string>
+    <string name="accessibility_desc_thermometer_icon">Ayarlar</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Favorilere ekle</string>
+    <string name="accessibility_desc_delete_favourite_icon">Favorilerden sil</string>
+    <string name="accessibility_desc_clear_field_icon">Alanı temizle</string>
+    <string name="accessibility_desc_position_icon">Konum</string>
+    <string name="accessibility_desc_info_icon">Bilgi</string>
+    <string name="accessibility_desc_description_icon">Açıklama Simgesi</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Dil Seçimi</string>
+    <string name="language_system">Sistem varsayılanı</string>
+</resources>

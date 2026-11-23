@@ -45,6 +45,8 @@
     <!--    Settings Screen-->
     <string name="settings">Impostazioni</string>
     <string name="use_dark_mode">Usa modalità scura</string>
+    <string name="app_language">Lingua dell\'app</string>
+    <string name="choose_app_language">Scegli la lingua per l\'interfaccia dell\'app</string>
     <string name="app_can_send_you_notifications">L\'app ora può inviarti notifiche</string>
     <string name="app_can_not_send_you_notifications">L\'app ora non può inviarti notifiche</string>
     <string name="tap_to_turn_it_on">Tocca se vuoi disattivarlo</string>
@@ -224,4 +226,8 @@
     <string name="accessibility_desc_position_icon">Posizione</string>
     <string name="accessibility_desc_info_icon">Informazioni</string>
     <string name="accessibility_desc_description_icon">Icona descrizione</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Selezione lingua</string>
+    <string name="language_system">Predefinito di sistema</string>
 </resources>

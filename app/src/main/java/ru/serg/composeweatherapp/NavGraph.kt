@@ -17,6 +17,7 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import ru.serg.composeweatherapp.navigation.CityWeatherScreenNavigation
+import ru.serg.composeweatherapp.navigation.LanguageSelectionScreenNavigation
 import ru.serg.composeweatherapp.navigation.MainScreenNavigation
 import ru.serg.composeweatherapp.navigation.SearchScreenNavigation
 import ru.serg.composeweatherapp.navigation.SettingsScreenNavigation
@@ -97,6 +98,8 @@ fun NavGraph(
             CityWeatherScreenNavigation(navigateBack, animationDuration)
 
             WidgetSettingsScreenNavigation(navigateBack)
+
+            LanguageSelectionScreenNavigation(navigateBack)
         },
     )
 

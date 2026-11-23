@@ -124,7 +124,7 @@ fun ComposeWeatherAppTheme(
     }
 
     CompositionLocalProvider(
-        LocalCustomColorsPalette provides CustomColors()
+        LocalCustomColorsPalette provides CustomColors(),
     ) {
 
         MaterialTheme(

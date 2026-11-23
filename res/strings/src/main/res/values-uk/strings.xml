@@ -1,0 +1,233 @@
+<resources>
+    <!--    Common-->
+    <string name="app_name" translatable="false">Serg Weather</string>
+    <string name="no_connection">Відсутнє підключення до Інтернету</string>
+    <string name="not_able_to_fetch">Не вдалося отримати дані з сервера\n Спробуйте пізніше</string>
+    <string name="exception_details">Деталі помилки %1$s</string>
+    <string name="now">зараз</string>
+    <string name="refresh">Оновити</string>
+
+    <string name="connection_restored">З\'єднання відновлено!</string>
+    <string name="no_network_connection">Відсутнє мережеве з\'єднання!</string>
+
+    <string name="last_updated_value">Останнє оновлення: %1$s</string>
+
+    <string name="today_value">Сьогодні %1$s</string>
+    <string name="yesterday_value">Вчора %1$s</string>
+
+    <string name="enter_city_name">Введіть назву міста або місця</string>
+    <string name="eg_city_name">наприклад, Лондон</string>
+
+    <string name="weather_in">Погода в</string>
+
+    <string name="no_weather_data_available">Дані про погоду відсутні</string>
+    <string name="please_allow_us_to_get_location_access">Будь ласка, надайте нам доступ до місцезнаходження</string>
+    <string name="click_here_to_change_it_in_settings">Натисніть тут, щоб змінити це в налаштуваннях</string>
+    <string name="or_find_city_manually">Або знайдіть місто вручну</string>
+
+    <string name="how_often_update_weather_data">Як часто оновлювати дані про погоду?</string>
+    <string name="weather_will_be_updated_every_value">Погода буде оновлюватися кожні %1$d годин</string>
+
+    <string name="look_for_the_place">Шукати місце</string>
+    <string name="favourite_places">Улюблені місця</string>
+    <string name="are_you_looking_for_one_of_this">Ви шукаєте щось із цього?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Ми не можемо показати вам погоду</string>
+    <string name="error_check_connection_or_try_again_later">Перевірте підключення до Інтернету або спробуйте пізніше</string>
+    <string name="error_no_results_found">Результатів не знайдено</string>
+
+    <string name="starts_at">Починається о</string>
+    <string name="end_at">Закінчується о</string>
+
+    <string name="feels_like">Відчувається як: %1$s</string>
+    <string name="precipitation_probability">Ймовірність опадів: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Налаштування</string>
+    <string name="use_dark_mode">Використовувати темний режим</string>
+    <string name="app_language">Мова програми</string>
+    <string name="choose_app_language">Виберіть мову для інтерфейсу програми</string>
+    <string name="app_can_send_you_notifications">Тепер додаток може надсилати вам сповіщення</string>
+    <string name="app_can_not_send_you_notifications">Тепер додаток не може надсилати вам сповіщення</string>
+    <string name="tap_to_turn_it_on">Торкніться, якщо хочете вимкнути</string>
+    <string name="tap_to_turn_it_off">Торкніться, якщо хочете увімкнути</string>
+    <string name="update_weather_in_background">Оновлювати погоду у фоновому режимі</string>
+    <string name="allow_get_updates_consumes_traffic">Дозвольте карті отримувати дані про погоду у фоновому режимі. Це витрачатиме певний обсяг мережевого трафіку</string>
+    <string name="location_is_on">Зараз додаток має доступ до місцезнаходження вашого пристрою</string>
+    <string name="location_is_off">Зараз додаток не має доступу до місцезнаходження вашого пристрою</string>
+    <string name="fetch_weather_every_morning">Отримувати погоду щоранку</string>
+    <string name="show_notifications_when_updated">Показувати сповіщення про погоду при отриманні оновлення</string>
+    <string name="show_widget_settings">Показати налаштування віджета</string>
+    <string name="settings_current_app_version">Версія додатка: %1$s</string>
+    <string name="show_alerts">Попередження про погоду</string>
+    <string name="show_alerts_desc">Показувати попередження про екстремальну погоду на головному екрані</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Налаштування віджета</string>
+    <string name="widget_settings_color">Колір віджета</string>
+    <string name="pick_color">Вибрати колір</string>
+    <string name="enter_color_code">Введіть код кольору</string>
+    <string name="color_code_format">У форматі XXXXX</string>
+    <string name="widget_settings_preview">Попередній перегляд віджета</string>
+    <string name="widget_settings_big_font_size">Розмір основного тексту віджета</string>
+    <string name="widget_settings_small_font_size">Розмір тексту додаткової інформації віджета</string>
+    <string name="widget_settings_system_data_label">Показати системні дані</string>
+    <string name="widget_settings_system_data_desc">Ця опція показує останній час, коли були отримані дані про погоду та оновлено віджет.\nВона може допомогти зрозуміти, чи віджет працює правильно</string>
+    <string name="widget_settings_weather_changes_label">Показувати попередження про зміни погоди</string>
+    <string name="widget_settings_weather_changes_desc">Попереджає вас про дощ, сніг або грозу протягом наступної години</string>
+    <string name="widget_settings_bottom_padding">Відстань між рядками</string>
+    <string name="widget_settings_icon_size">Розмір значка погоди</string>
+    <string name="widget_settings_bad_weather_example">Сильний дощ</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Одиниці вимірювання</string>
+
+    <string name="units_metric_title">Метрична</string>
+    <string name="units_imperial_title">Імперська</string>
+    <string name="units_kelvin_title">Кельвін</string>
+
+    <string name="units_metric_description">Температура в Цельсіях, швидкість вітру в метрах/секунду</string>
+    <string name="units_imperial_description">Температура в Фаренгейтах і швидкість вітру в милях/годину</string>
+    <string name="units_kelvin_description">Температура в Кельвінах і швидкість вітру в метрах/секунду</string>
+
+    <string name="units_metric_degrees" translatable="false">℃</string>
+    <string name="units_imperial_degrees" translatable="false">℉</string>
+    <string name="units_kelvin_degrees" translatable="false">K</string>
+
+    <string name="units_metric_wind_speed">м/с</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">м/с</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">Індекс UV: %1$s</string>
+    <string name="ultraviolet_index">Ультрафіолетовий індекс</string>
+    <string name="uvi_low">Низький</string>
+    <string name="uvi_moderate">Помірний</string>
+    <string name="uvi_high">Високий</string>
+    <string name="uvi_very_high">Дуже високий</string>
+    <string name="uvi_extreme">Екстремальний</string>
+
+    <string name="uiv_low_description">Низька небезпека від УФ-променів Сонця для пересічної людини</string>
+    <string name="uiv_moderate_description">Помірний ризик шкоди від незахищеного впливу сонця</string>
+    <string name="uiv_high_description">Високий ризик шкоди від незахищеного впливу сонця. Потрібен захист від пошкодження шкіри та очей</string>
+    <string name="uiv_very_high_description">Дуже високий ризик шкоди від незахищеного впливу сонця. Вживайте додаткових заходів обережності, оскільки незахищена шкіра та очі будуть пошкоджені і можуть швидко згоріти</string>
+    <string name="uiv_extreme_description">Екстремальний ризик шкоди від незахищеного впливу сонця. Вживайте всіх заходів обережності, оскільки незахищена шкіра та очі можуть згоріти за лічені хвилини</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Якість повітря: %1$s</string>
+    <string name="aqi_good">Добра</string>
+    <string name="aqi_fair">Задовільна</string>
+    <string name="aqi_moderate">Помірна</string>
+    <string name="aqi_poor">Погана</string>
+    <string name="aqi_very_poor">Дуже погана</string>
+
+    <string name="aqi_eu_index_1">Добра</string>
+    <string name="aqi_eu_index_2">Задовільна</string>
+    <string name="aqi_eu_index_3">Помірна</string>
+    <string name="aqi_eu_index_4">Погана</string>
+    <string name="aqi_eu_index_5">Дуже погана</string>
+    <string name="aqi_eu_index_6">Надзвичайно погана</string>
+    <string name="aqi_eu_index_unknown">Невідомо</string>
+    <string name="aqi_eu_general_pop_desc_1">Якість повітря добра. Насолоджуйтесь своїми звичайними заняттями на свіжому повітрі</string>
+    <string name="aqi_eu_general_pop_desc_2">Насолоджуйтесь своїми звичайними заняттями на свіжому повітрі</string>
+    <string name="aqi_eu_general_pop_desc_3">Насолоджуйтесь своїми звичайними заняттями на свіжому повітрі</string>
+    <string name="aqi_eu_general_pop_desc_4">Розгляньте можливість зменшення інтенсивних занять на свіжому повітрі, якщо ви відчуваєте такі симптоми, як біль в очах, кашель або біль у горлі</string>
+    <string name="aqi_eu_general_pop_desc_5">Розгляньте можливість зменшення інтенсивних занять на свіжому повітрі, якщо ви відчуваєте такі симптоми, як біль в очах, кашель або біль у горлі	</string>
+    <string name="aqi_eu_general_pop_desc_6">Зменште фізичну активність на свіжому повітрі.	</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Якість повітря добра. Насолоджуйтесь своїми звичайними заняттями на свіжому повітрі</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Насолоджуйтесь своїми звичайними заняттями на свіжому повітрі</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Розгляньте можливість зменшення інтенсивних занять на свіжому повітрі, якщо ви відчуваєте симптоми</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Розгляньте можливість зменшення фізичної активності, особливо на свіжому повітрі, особливо якщо ви відчуваєте симптоми</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Зменште фізичну активність, особливо на свіжому повітрі, особливо якщо ви відчуваєте симптоми</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Уникайте фізичної активності на свіжому повітрі</string>
+
+    <string name="aqi_index">Індекс якості повітря</string>
+    <string name="aqi_general_population">Загальна популяція</string>
+    <string name="aqi_sensitive_population">Чутливі популяції</string>
+    <string name="aqi_based_on_eu_calc">Масштабовано за Європейським індексом якості повітря, клацніть для отримання додаткової інформації</string>
+    <string name="aqi_eu_link" translatable="false">https://airindex.eea.europa.eu/AQI/index.html#</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Діоксид азоту</string>
+    <string name="aqi_no2_link">https://en.wikipedia.org/wiki/Nitrogen_dioxide</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Озон</string>
+    <string name="aqi_o3_link">https://en.wikipedia.org/wiki/Ozone</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Діоксид сірки</string>
+    <string name="aqi_so2_link">https://en.wikipedia.org/wiki/Sulfur_dioxide</string>
+    <string name="aqi_pm25">Концентрація PM2.5</string>
+    <string name="aqi_pm25_desc">Дрібні частинки</string>
+    <string name="aqi_pm25_link">https://en.wikipedia.org/wiki/Particulates</string>
+    <string name="aqi_pm10">Концентрація PM10</string>
+    <string name="aqi_pm10_desc">Грубі частинки</string>
+    <string name="aqi_pm10_link">https://en.wikipedia.org/wiki/Particulates#Size,_shape,_and_solubility_matter</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Очікуються зміни погоди: %1$s</string>
+    <string name="widget_last_updated">Останнє оновлення %1$s</string>
+    <string name="widget_last_recomposition">Останнє перемальовування %1$s</string>
+
+    <string name="local_time">Місцевий час: %1$s</string>
+
+    <string name="wind">Вітер</string>
+    <string name="humidity">Вологість</string>
+    <string name="pressure">Тиск</string>
+    <string name="wind_value">Швидкість вітру: %1$.1f %2$s</string>
+    <string name="humidity_value">Вологість: %1$d%%</string>
+    <string name="pressure_value">Тиск: %1$d</string>
+    <string name="precipitation_probability_value">Ймовірність опадів: %1$d%%</string>
+    <string name="precipitation_amount_value">Кількість опадів: %1$dmm</string>
+
+    <string name="sunrise">Схід сонця</string>
+
+    <string name="morning_value">Ранок: %1$.0f%2$s</string>
+    <string name="day_value">День: %1$.0f%2$s</string>
+    <string name="evening_value">Вечір: %1$.0f%2$s</string>
+    <string name="night_value">Ніч: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Денний макс.: %1$.0f%2$s</string>
+    <string name="daily_min_value">Денний мін.: %1$.0f%2$s</string>
+    <string name="feels_max_value">Відчувається макс.: %1$.0f%2$s</string>
+    <string name="feels_min_value">Відчувається мін.: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Схід сонця: %1$s</string>
+    <string name="sunset_value">Захід сонця: %1$s</string>
+
+    <string name="hourly">Погодинна</string>
+    <string name="daily">Щоденна</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Ласкаво просимо</string>
+    <string name="search_city">Шукати місце за назвою</string>
+    <string name="turn_on_geolocation">Увімкнути геолокацію</string>
+    <string name="welcome_desc_breaks" translatable="false">%2$s%3$s
+    </string>
+    <string name="welcome_desc">Ласкаво просимо до додатка Serg Weather\n\nУ нас є два різні варіанти отримання даних про погоду
+        \n\nПерший варіант - ввести назву місця, яке вас цікавить.
+        \n\nДругий - дозволити додатку перевірити геолокацію вашого пристрою. Це може бути точніше, ніж попереднє
+    </string>
+    <string name="welc_app">Ласкаво просимо до додатка Serg Weather\n\nУ нас є два різні варіанти отримання даних про погоду\n\n</string>
+    <string name="welc_f">- ввести назву місця, яке вас цікавить.\n\n</string>
+    <string name="welc_s">- дозволити додатку перевірити геолокацію вашого пристрою. Це може бути точніше, ніж попереднє</string>
+    <string name="first">Перший </string>
+    <string name="second">Другий </string>
+
+    <string name="degree_sign" translatable="false">°</string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Значок погоди</string>
+    <string name="accessibility_desc_search_icon">Пошук</string>
+    <string name="accessibility_desc_settings_icon">Налаштування</string>
+    <string name="accessibility_desc_thermometer_icon">Налаштування</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Додати до обраного</string>
+    <string name="accessibility_desc_delete_favourite_icon">Видалити обране</string>
+    <string name="accessibility_desc_clear_field_icon">Очистити поле</string>
+    <string name="accessibility_desc_position_icon">Позиція</string>
+    <string name="accessibility_desc_info_icon">Інформація</string>
+    <string name="accessibility_desc_description_icon">Значок опису</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Вибір мови</string>
+    <string name="language_system">Системний за замовчуванням</string>
+</resources>

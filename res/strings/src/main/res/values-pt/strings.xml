@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">Sem conexão com a Internet</string>
+    <string name="not_able_to_fetch">Não foi possível obter dados do servidor\n Tente novamente mais tarde</string>
+    <string name="exception_details">Detalhes do erro %1$s</string>
+    <string name="now">agora</string>
+    <string name="refresh">Atualizar</string>
+
+    <string name="connection_restored">Conexão Restaurada!</string>
+    <string name="no_network_connection">Sem Conexão de Rede!</string>
+
+    <string name="last_updated_value">Última atualização: %1$s</string>
+
+    <string name="today_value">Hoje %1$s</string>
+    <string name="yesterday_value">Ontem %1$s</string>
+
+    <string name="enter_city_name">Digite o nome da cidade ou local</string>
+    <string name="eg_city_name">ex: Londres</string>
+
+    <string name="weather_in">Tempo em</string>
+
+    <string name="no_weather_data_available">Não há dados meteorológicos disponíveis</string>
+    <string name="please_allow_us_to_get_location_access">Por favor, permita-nos acesso à localização</string>
+    <string name="click_here_to_change_it_in_settings">Clique aqui para alterar nas configurações</string>
+    <string name="or_find_city_manually">Ou encontre a cidade manualmente</string>
+
+    <string name="how_often_update_weather_data">Com que frequência atualizar os dados meteorológicos?</string>
+    <string name="weather_will_be_updated_every_value">O tempo será atualizado a cada %1$d horas</string>
+
+    <string name="look_for_the_place">Procurar o local</string>
+    <string name="favourite_places">Locais favoritos</string>
+    <string name="are_you_looking_for_one_of_this">Você está procurando por um destes?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Não podemos mostrar-lhe o tempo</string>
+    <string name="error_check_connection_or_try_again_later">Verifique a conexão com a internet ou tente novamente mais tarde</string>
+    <string name="error_no_results_found">Nenhum resultado encontrado</string>
+
+    <string name="starts_at">Começa às</string>
+    <string name="end_at">Termina às</string>
+
+    <string name="feels_like">Sensação térmica: %1$s</string>
+    <string name="precipitation_probability">Probabilidade de precipitação: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Configurações</string>
+    <string name="use_dark_mode">Usar modo escuro</string>
+    <string name="app_language">Idioma do aplicativo</string>
+    <string name="choose_app_language">Escolha o idioma para a interface do aplicativo</string>
+    <string name="app_can_send_you_notifications">Agora o aplicativo pode enviar notificações</string>
+    <string name="app_can_not_send_you_notifications">Agora o aplicativo não pode enviar notificações</string>
+    <string name="tap_to_turn_it_on">Toque para desativar</string>
+    <string name="tap_to_turn_it_off">Toque para ativar</string>
+    <string name="update_weather_in_background">Atualizar tempo em segundo plano</string>
+    <string name="allow_get_updates_consumes_traffic">Permitir que o aplicativo obtenha dados sobre o tempo em segundo plano. Isso consumirá algum tráfego de rede</string>
+    <string name="location_is_on">Agora o aplicativo tem acesso à localização do seu dispositivo</string>
+    <string name="location_is_off">Agora o aplicativo não tem acesso à localização do seu dispositivo</string>
+    <string name="fetch_weather_every_morning">Obter tempo todas as manhãs</string>
+    <string name="show_notifications_when_updated">Mostrar notificações meteorológicas ao receber atualização</string>
+    <string name="show_widget_settings">Mostrar configurações do widget</string>
+    <string name="settings_current_app_version">Versão do aplicativo: %1$s</string>
+    <string name="show_alerts">Alertas meteorológicos</string>
+    <string name="show_alerts_desc">Mostrar alertas de tempo extremo na tela principal</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Configurações do widget</string>
+    <string name="widget_settings_color">Cor do widget</string>
+    <string name="pick_color">Escolher cor</string>
+    <string name="enter_color_code">Digite o código de cor</string>
+    <string name="color_code_format">No formato XXXXX</string>
+    <string name="widget_settings_preview">Visualização do widget</string>
+    <string name="widget_settings_big_font_size">Tamanho do texto principal do widget</string>
+    <string name="widget_settings_small_font_size">Tamanho do texto de informações adicionais do widget</string>
+    <string name="widget_settings_system_data_label">Mostrar dados do sistema</string>
+    <string name="widget_settings_system_data_desc">Esta opção mostra a última vez que os dados meteorológicos foram obtidos e o widget foi atualizado.\nIsso pode ajudar a entender se o widget está funcionando corretamente ou não</string>
+    <string name="widget_settings_weather_changes_label">Mostrar avisos de mudanças meteorológicas</string>
+    <string name="widget_settings_weather_changes_desc">Alertá-lo sobre chuva, neve ou tempestade na próxima hora</string>
+    <string name="widget_settings_bottom_padding">Espaço entre linhas</string>
+    <string name="widget_settings_icon_size">Tamanho do ícone meteorológico</string>
+    <string name="widget_settings_bad_weather_example">Chuva forte</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Unidades de medida</string>
+
+    <string name="units_metric_title">Métrico</string>
+    <string name="units_imperial_title">Imperial</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Temperatura em Celsius, velocidade do vento em metro/seg</string>
+    <string name="units_imperial_description">Temperatura em Fahrenheit e velocidade do vento em milhas/hora</string>
+    <string name="units_kelvin_description">Temperatura em Kelvin e velocidade do vento em metro/seg</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">Índice UV: %1$s</string>
+    <string name="ultraviolet_index">Índice ultravioleta</string>
+    <string name="uvi_low">Baixo</string>
+    <string name="uvi_moderate">Moderado</string>
+    <string name="uvi_high">Alto</string>
+    <string name="uvi_very_high">Muito alto</string>
+    <string name="uvi_extreme">Extremo</string>
+
+    <string name="uiv_low_description">Baixo perigo dos raios UV do Sol para a pessoa comum</string>
+    <string name="uiv_moderate_description">Risco moderado de danos por exposição solar desprotegida</string>
+    <string name="uiv_high_description">Alto risco de danos por exposição solar desprotegida. É necessária proteção contra danos na pele e nos olhos</string>
+    <string name="uiv_very_high_description">Risco muito alto de danos por exposição solar desprotegida. Tome precauções extras porque a pele e os olhos desprotegidos serão danificados e podem queimar rapidamente</string>
+    <string name="uiv_extreme_description">Risco extremo de danos por exposição solar desprotegida. Tome todas as precauções porque a pele e os olhos desprotegidos podem queimar em minutos</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Qualidade do ar: %1$s</string>
+    <string name="aqi_good">Boa</string>
+    <string name="aqi_fair">Razoável</string>
+    <string name="aqi_moderate">Moderada</string>
+    <string name="aqi_poor">Má</string>
+    <string name="aqi_very_poor">Muito má</string>
+
+    <string name="aqi_eu_index_1">Boa</string>
+    <string name="aqi_eu_index_2">Razoável</string>
+    <string name="aqi_eu_index_3">Moderada</string>
+    <string name="aqi_eu_index_4">Má</string>
+    <string name="aqi_eu_index_5">Muito má</string>
+    <string name="aqi_eu_index_6">Extremamente má</string>
+    <string name="aqi_eu_index_unknown">Desconhecida</string>
+    <string name="aqi_eu_general_pop_desc_1">A qualidade do ar está boa. Aproveite suas atividades habituais ao ar livre</string>
+    <string name="aqi_eu_general_pop_desc_2">Aproveite suas atividades habituais ao ar livre</string>
+    <string name="aqi_eu_general_pop_desc_3">Aproveite suas atividades habituais ao ar livre</string>
+    <string name="aqi_eu_general_pop_desc_4">Considere reduzir atividades intensas ao ar livre, se experimentar sintomas como dor nos olhos, tosse ou dor de garganta</string>
+    <string name="aqi_eu_general_pop_desc_5">Considere reduzir atividades intensas ao ar livre, se experimentar sintomas como dor nos olhos, tosse ou dor de garganta</string>
+    <string name="aqi_eu_general_pop_desc_6">Reduza atividades físicas ao ar livre</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">A qualidade do ar está boa. Aproveite suas atividades habituais ao ar livre</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Aproveite suas atividades habituais ao ar livre</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Considere reduzir atividades intensas ao ar livre, se experimentar sintomas</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Considere reduzir atividades físicas, especialmente ao ar livre, se experimentar sintomas</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Reduza atividades físicas, especialmente ao ar livre, se experimentar sintomas</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Evite atividades físicas ao ar livre</string>
+
+    <string name="aqi_index">Índice de qualidade do ar</string>
+    <string name="aqi_general_population">População geral</string>
+    <string name="aqi_sensitive_population">Populações sensíveis</string>
+    <string name="aqi_based_on_eu_calc">Dimensionado com o Índice Europeu de Qualidade do Ar, clique para mais informações</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Dióxido de nitrogênio</string>
+    <string name="aqi_no2_link">https://pt.wikipedia.org/wiki/Di%C3%B3xido_de_nitrog%C3%A9nio</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozônio</string>
+    <string name="aqi_o3_link">https://pt.wikipedia.org/wiki/Ozono</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Dióxido de enxofre</string>
+    <string name="aqi_so2_link">https://pt.wikipedia.org/wiki/Di%C3%B3xido_de_enxofre</string>
+    <string name="aqi_pm25">Concentração de PM2.5</string>
+    <string name="aqi_pm25_desc">Partículas finas</string>
+    <string name="aqi_pm25_link">https://pt.wikipedia.org/wiki/Material_particulado</string>
+    <string name="aqi_pm10">Concentração de PM10</string>
+    <string name="aqi_pm10_desc">Partículas grossas</string>
+    <string name="aqi_pm10_link">https://pt.wikipedia.org/wiki/Material_particulado</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Mudanças meteorológicas esperadas: %1$s</string>
+    <string name="widget_last_updated">Última atualização %1$s</string>
+    <string name="widget_last_recomposition">Última reconstrução %1$s</string>
+
+    <string name="local_time">Hora local: %1$s</string>
+
+    <string name="wind">Vento</string>
+    <string name="humidity">Humidade</string>
+    <string name="pressure">Pressão</string>
+    <string name="wind_value">Velocidade do vento: %1$.1f %2$s</string>
+    <string name="humidity_value">Humidade: %1$d%%</string>
+    <string name="pressure_value">Pressão: %1$d</string>
+    <string name="precipitation_probability_value">Probabilidade de precipitação: %1$d%%</string>
+    <string name="precipitation_amount_value">Quantidade de precipitação: %1$dmm</string>
+
+    <string name="sunrise">Nascer do sol</string>
+
+    <string name="morning_value">Manhã: %1$.0f%2$s</string>
+    <string name="day_value">Dia: %1$.0f%2$s</string>
+    <string name="evening_value">Tarde: %1$.0f%2$s</string>
+    <string name="night_value">Noite: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Máxima diária: %1$.0f%2$s</string>
+    <string name="daily_min_value">Mínima diária: %1$.0f%2$s</string>
+    <string name="feels_max_value">Sensação térmica máxima: %1$.0f%2$s</string>
+    <string name="feels_min_value">Sensação térmica mínima: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Nascer do sol: %1$s</string>
+    <string name="sunset_value">Pôr do sol: %1$s</string>
+
+    <string name="hourly">Por hora</string>
+    <string name="daily">Diário</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Bem-vindo</string>
+    <string name="search_city">Pesquisar local pelo nome</string>
+    <string name="turn_on_geolocation">Ativar geolocalização</string>
+    <string name="welcome_desc">Bem-vindo ao aplicativo Serg Weather\n\nTemos duas opções diferentes para obter dados meteorológicos
+        \n\nA primeira é inserir o nome do local que lhe interessa.
+        \n\nA segunda é permitir que o aplicativo verifique a geoposição do seu dispositivo. Pode ser mais preciso que a anterior
+    </string>
+    <string name="welc_app">Bem-vindo ao aplicativo Serg Weather\n\nTemos duas opções diferentes para obter dados meteorológicos\n\n</string>
+    <string name="welc_f">uma é inserir o nome do local que lhe interessa.\n\n</string>
+    <string name="welc_s">é permitir que o aplicativo verifique a geoposição do seu dispositivo. Pode ser mais preciso que a anterior</string>
+    <string name="first">Primeira </string>
+    <string name="second">Segunda </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Ícone meteorológico</string>
+    <string name="accessibility_desc_search_icon">Pesquisar</string>
+    <string name="accessibility_desc_settings_icon">Configurações</string>
+    <string name="accessibility_desc_thermometer_icon">Termômetro</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Adicionar aos favoritos</string>
+    <string name="accessibility_desc_delete_favourite_icon">Eliminar favorito</string>
+    <string name="accessibility_desc_clear_field_icon">Limpar campo</string>
+    <string name="accessibility_desc_position_icon">Posição</string>
+    <string name="accessibility_desc_info_icon">Informação</string>
+    <string name="accessibility_desc_description_icon">Ícone de descrição</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Seleção de idioma</string>
+    <string name="language_system">Padrão do sistema</string>
+</resources>

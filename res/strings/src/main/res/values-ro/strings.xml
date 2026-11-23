@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">Fără conexiune la internet</string>
+    <string name="not_able_to_fetch">Nu se pot obține date de la server\n Vă rugăm să încercați mai târziu</string>
+    <string name="exception_details">Detalii eroare %1$s</string>
+    <string name="now">acum</string>
+    <string name="refresh">Reîmprospătare</string>
+
+    <string name="connection_restored">Conexiune restabilită!</string>
+    <string name="no_network_connection">Fără conexiune la rețea!</string>
+
+    <string name="last_updated_value">Ultima actualizare: %1$s</string>
+
+    <string name="today_value">Astăzi %1$s</string>
+    <string name="yesterday_value">Ieri %1$s</string>
+
+    <string name="enter_city_name">Introduceți numele orașului sau locației</string>
+    <string name="eg_city_name">de ex. Londra</string>
+
+    <string name="weather_in">Vreme în</string>
+
+    <string name="no_weather_data_available">Nu sunt disponibile date meteorologice</string>
+    <string name="please_allow_us_to_get_location_access">Vă rugăm să ne permiteți accesul la locație</string>
+    <string name="click_here_to_change_it_in_settings">Faceți clic aici pentru a schimba în setări</string>
+    <string name="or_find_city_manually">Sau găsiți orașul manual</string>
+
+    <string name="how_often_update_weather_data">Cât de des să se actualizeze datele meteo?</string>
+    <string name="weather_will_be_updated_every_value">Vremea va fi actualizată la fiecare %1$d ore</string>
+
+    <string name="look_for_the_place">Căutați locul</string>
+    <string name="favourite_places">Locuri favorite</string>
+    <string name="are_you_looking_for_one_of_this">Căutați unul dintre acestea?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Nu vă putem arăta vremea</string>
+    <string name="error_check_connection_or_try_again_later">Verificați conexiunea la internet sau încercați din nou mai târziu</string>
+    <string name="error_no_results_found">Nu s-au găsit rezultate</string>
+
+    <string name="starts_at">Începe la</string>
+    <string name="end_at">Se termină la</string>
+
+    <string name="feels_like">Se simte ca: %1$s</string>
+    <string name="precipitation_probability">Probabilitate de precipitații: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Setări</string>
+    <string name="use_dark_mode">Utilizați modul întunecat</string>
+    <string name="app_language">Limba aplicației</string>
+    <string name="choose_app_language">Alegeți limba pentru interfața aplicației</string>
+    <string name="app_can_send_you_notifications">Acum aplicația vă poate trimite notificări</string>
+    <string name="app_can_not_send_you_notifications">Acum aplicația nu vă poate trimite notificări</string>
+    <string name="tap_to_turn_it_on">Atingeți pentru a dezactiva</string>
+    <string name="tap_to_turn_it_off">Atingeți pentru a activa</string>
+    <string name="update_weather_in_background">Actualizare vreme în fundal</string>
+    <string name="allow_get_updates_consumes_traffic">Permiteți aplicației să obțină date despre vreme în fundal. Va consuma trafic de rețea</string>
+    <string name="location_is_on">Aplicația are acum acces la locația dispozitivului</string>
+    <string name="location_is_off">Aplicația nu are acum acces la locația dispozitivului</string>
+    <string name="fetch_weather_every_morning">Obțineți vremea în fiecare dimineață</string>
+    <string name="show_notifications_when_updated">Afișați notificări meteo când primiți actualizări</string>
+    <string name="show_widget_settings">Afișați setările widget-ului</string>
+    <string name="settings_current_app_version">Versiunea aplicației: %1$s</string>
+    <string name="show_alerts">Alerte meteo</string>
+    <string name="show_alerts_desc">Afișați alerte meteo extreme pe ecranul principal</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Setări widget</string>
+    <string name="widget_settings_color">Culoare widget</string>
+    <string name="pick_color">Alegeți culoarea</string>
+    <string name="enter_color_code">Introduceți codul culorii</string>
+    <string name="color_code_format">În format XXXXX</string>
+    <string name="widget_settings_preview">Previzualizare widget</string>
+    <string name="widget_settings_big_font_size">Dimensiune text principal widget</string>
+    <string name="widget_settings_small_font_size">Dimensiune text info suplimentare widget</string>
+    <string name="widget_settings_system_data_label">Afișați date de sistem</string>
+    <string name="widget_settings_system_data_desc">Această opțiune afișează ultima dată când au fost obținute datele meteo și widget-ul a fost actualizat.\nAceasta poate ajuta să înțelegeți dacă widget-ul funcționează corect sau nu</string>
+    <string name="widget_settings_weather_changes_label">Afișați avertismente de schimbări meteo</string>
+    <string name="widget_settings_weather_changes_desc">Vă avertizează despre ploaie, zăpadă sau furtună în ora următoare</string>
+    <string name="widget_settings_bottom_padding">Spațiu între linii</string>
+    <string name="widget_settings_icon_size">Dimensiune pictogramă meteo</string>
+    <string name="widget_settings_bad_weather_example">Ploaie torențială</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Unități de măsură</string>
+
+    <string name="units_metric_title">Metric</string>
+    <string name="units_imperial_title">Imperial</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Temperatură în Celsius, viteza vântului în metri/secundă</string>
+    <string name="units_imperial_description">Temperatură în Fahrenheit și viteza vântului în mile/oră</string>
+    <string name="units_kelvin_description">Temperatură în Kelvin și viteza vântului în metri/secundă</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">Index UV: %1$s</string>
+    <string name="ultraviolet_index">Index ultraviolet</string>
+    <string name="uvi_low">Scăzut</string>
+    <string name="uvi_moderate">Moderat</string>
+    <string name="uvi_high">Ridicat</string>
+    <string name="uvi_very_high">Foarte ridicat</string>
+    <string name="uvi_extreme">Extrem</string>
+
+    <string name="uiv_low_description">Pericol scăzut de la razele UV ale soarelui pentru persoana medie</string>
+    <string name="uiv_moderate_description">Risc moderat de vătămare de la expunerea neprotejată la soare</string>
+    <string name="uiv_high_description">Risc ridicat de vătămare de la expunerea neprotejată la soare. Este necesară protecția împotriva deteriorării pielii și ochilor</string>
+    <string name="uiv_very_high_description">Risc foarte ridicat de vătămare de la expunerea neprotejată la soare. Luați precauții suplimentare deoarece pielea și ochii neprotejați se vor deteriora și se pot arde rapid</string>
+    <string name="uiv_extreme_description">Risc extrem de vătămare de la expunerea neprotejată la soare. Luați toate precauțiile deoarece pielea și ochii neprotejați se pot arde în câteva minute</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Calitatea aerului: %1$s</string>
+    <string name="aqi_good">Bună</string>
+    <string name="aqi_fair">Acceptabilă</string>
+    <string name="aqi_moderate">Moderată</string>
+    <string name="aqi_poor">Proastă</string>
+    <string name="aqi_very_poor">Foarte proastă</string>
+
+    <string name="aqi_eu_index_1">Bună</string>
+    <string name="aqi_eu_index_2">Acceptabilă</string>
+    <string name="aqi_eu_index_3">Moderată</string>
+    <string name="aqi_eu_index_4">Proastă</string>
+    <string name="aqi_eu_index_5">Foarte proastă</string>
+    <string name="aqi_eu_index_6">Extrem de proastă</string>
+    <string name="aqi_eu_index_unknown">Necunoscută</string>
+    <string name="aqi_eu_general_pop_desc_1">Calitatea aerului este bună. Bucurați-vă de activitățile obișnuite în aer liber</string>
+    <string name="aqi_eu_general_pop_desc_2">Bucurați-vă de activitățile obișnuite în aer liber</string>
+    <string name="aqi_eu_general_pop_desc_3">Bucurați-vă de activitățile obișnuite în aer liber</string>
+    <string name="aqi_eu_general_pop_desc_4">Luați în considerare reducerea activităților intense în aer liber, dacă prezentați simptome precum dureri de ochi, tuse sau dureri în gât</string>
+    <string name="aqi_eu_general_pop_desc_5">Luați în considerare reducerea activităților intense în aer liber, dacă prezentați simptome precum dureri de ochi, tuse sau dureri în gât</string>
+    <string name="aqi_eu_general_pop_desc_6">Reduceți activitățile fizice în aer liber</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Calitatea aerului este bună. Bucurați-vă de activitățile obișnuite în aer liber</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Bucurați-vă de activitățile obișnuite în aer liber</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Luați în considerare reducerea activităților intense în aer liber, dacă prezentați simptome</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Luați în considerare reducerea activităților fizice, mai ales în aer liber, dacă prezentați simptome</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Reduceți activitățile fizice, mai ales în aer liber, dacă prezentați simptome</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Evitați activitățile fizice în aer liber</string>
+
+    <string name="aqi_index">Indicele calității aerului</string>
+    <string name="aqi_general_population">Populația generală</string>
+    <string name="aqi_sensitive_population">Populații sensibile</string>
+    <string name="aqi_based_on_eu_calc">Calibrat cu Indicele European al Calității Aerului, faceți clic pentru mai multe informații</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Dioxid de azot</string>
+    <string name="aqi_no2_link">https://ro.wikipedia.org/wiki/Dioxid_de_azot</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozon</string>
+    <string name="aqi_o3_link">https://ro.wikipedia.org/wiki/Ozon</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Dioxid de sulf</string>
+    <string name="aqi_so2_link">https://ro.wikipedia.org/wiki/Dioxid_de_sulf</string>
+    <string name="aqi_pm25">Concentrație PM2.5</string>
+    <string name="aqi_pm25_desc">Particule fine</string>
+    <string name="aqi_pm25_link">https://ro.wikipedia.org/wiki/Particule_în_suspensie</string>
+    <string name="aqi_pm10">Concentrație PM10</string>
+    <string name="aqi_pm10_desc">Particule grosiere</string>
+    <string name="aqi_pm10_link">https://ro.wikipedia.org/wiki/Particule_în_suspensie</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Schimbări meteo așteptate: %1$s</string>
+    <string name="widget_last_updated">Ultima actualizare %1$s</string>
+    <string name="widget_last_recomposition">Ultima redesenare %1$s</string>
+
+    <string name="local_time">Ora locală: %1$s</string>
+
+    <string name="wind">Vânt</string>
+    <string name="humidity">Umiditate</string>
+    <string name="pressure">Presiune</string>
+    <string name="wind_value">Viteza vântului: %1$.1f %2$s</string>
+    <string name="humidity_value">Umiditate: %1$d%%</string>
+    <string name="pressure_value">Presiune: %1$d</string>
+    <string name="precipitation_probability_value">Probabilitate de precipitații: %1$d%%</string>
+    <string name="precipitation_amount_value">Cantitate de precipitații: %1$dmm</string>
+
+    <string name="sunrise">Răsărit</string>
+
+    <string name="morning_value">Dimineață: %1$.0f%2$s</string>
+    <string name="day_value">Zi: %1$.0f%2$s</string>
+    <string name="evening_value">Seară: %1$.0f%2$s</string>
+    <string name="night_value">Noapte: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Maxim zilnic: %1$.0f%2$s</string>
+    <string name="daily_min_value">Minim zilnic: %1$.0f%2$s</string>
+    <string name="feels_max_value">Se simte maxim: %1$.0f%2$s</string>
+    <string name="feels_min_value">Se simte minim: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Răsărit: %1$s</string>
+    <string name="sunset_value">Apus: %1$s</string>
+
+    <string name="hourly">Orar</string>
+    <string name="daily">Zilnic</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Bun venit</string>
+    <string name="search_city">Căutați locul după nume</string>
+    <string name="turn_on_geolocation">Activați geolocalizarea</string>
+    <string name="welcome_desc">Bun venit la aplicația Serg Weather\n\nAvem două opțiuni diferite pentru a obține date meteo
+        \n\nPrima este să introduceți numele locului care vă interesează.
+        \n\nA doua este să permiteți aplicației să verifice geopozițiunea dispozitivului. Aceasta ar putea fi mai precisă decât precedenta
+    </string>
+    <string name="welc_app">Bun venit la aplicația Serg Weather\n\nAvem două opțiuni diferite pentru a obține date meteo\n\n</string>
+    <string name="welc_f">una este să introduceți numele locului care vă interesează.\n\n</string>
+    <string name="welc_s">este să permiteți aplicației să verifice geopozițiunea dispozitivului. Aceasta ar putea fi mai precisă decât precedenta</string>
+    <string name="first">Prima </string>
+    <string name="second">A doua </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Pictogramă meteo</string>
+    <string name="accessibility_desc_search_icon">Căutare</string>
+    <string name="accessibility_desc_settings_icon">Setări</string>
+    <string name="accessibility_desc_thermometer_icon">Termometru</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Adăugați la favorite</string>
+    <string name="accessibility_desc_delete_favourite_icon">Ștergeți favoritul</string>
+    <string name="accessibility_desc_clear_field_icon">Curățați câmpul</string>
+    <string name="accessibility_desc_position_icon">Poziție</string>
+    <string name="accessibility_desc_info_icon">Informații</string>
+    <string name="accessibility_desc_description_icon">Pictogramă descriere</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Selectare limbă</string>
+    <string name="language_system">Implicit sistem</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_french">Français</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_italian">Italiano</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_bengali">বাংলা</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_czech">Čeština</string>
+    <string name="language_danish">Dansk</string>
+    <string name="language_dutch">Nederlands</string>
+    <string name="language_greek">Ελληνικά</string>
+    <string name="language_farsi">فارسی</string>
+    <string name="language_finnish">Suomi</string>
+    <string name="language_hebrew">עברית</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_korean">한국어</string>
+    <string name="language_malay">Bahasa Melayu</string>
+    <string name="language_norwegian">Norsk</string>
+    <string name="language_polish">Polski</string>
+    <string name="language_romanian">Română</string>
+    <string name="language_swedish">Svenska</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+</resources>

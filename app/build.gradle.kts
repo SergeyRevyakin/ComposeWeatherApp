@@ -1,8 +1,8 @@
-import com.android.build.gradle.internal.api.BaseVariantOutputImpl
+import com.android.build.api.artifact.SingleArtifact
+import com.android.build.api.variant.BuiltArtifactsLoader
 
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin)
     alias(libs.plugins.hilt)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.ksp)
@@ -12,26 +12,39 @@ plugins {
 }
 
 android {
-    compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "ru.serg.composeweatherapp"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 98
-        versionName = "0.98"
+        versionCode = 99
+        versionName = "0.99"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-        multiDexEnabled = true
 
         vectorDrawables {
             useSupportLibrary = true
         }
     }
 
+    androidResources {
+        generateLocaleConfig = true
+    }
+
+    // The app has an in-app language picker, so every language must ship in the base APK.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+
     sourceSets {
-        getByName("androidTest").assets.srcDir("$projectDir/schemas")
+        getByName("androidTest").assets.directories.add("$projectDir/schemas")
     }
 
     buildTypes {
@@ -45,15 +58,6 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-        }
-    }
-
-    applicationVariants.all {
-        outputs.forEach { output ->
-            if (output is BaseVariantOutputImpl) {
-                output.outputFileName =
-                    "serg_weather_${this.versionCode}_${name}.${output.outputFile.extension}"
-            }
         }
     }
 
@@ -131,6 +135,7 @@ dependencies {
     implementation(project(":core:navigation"))
     implementation(project(":core:mvi_core"))
     implementation(project(":feature:settings_feature"))
+    implementation(project(":feature:language_selection"))
     implementation(project(":feature:choose_city_feature"))
     implementation(project(":feature:city_weather"))
     implementation(project(":feature:main_pager"))
@@ -156,8 +161,6 @@ dependencies {
 
     implementation(libs.androidx.datastore.preferences)
 
-    implementation(libs.androidx.multidex)
-
     implementation(libs.androidx.glance)
     implementation(libs.androidx.glance.appwidget)
     implementation(libs.androidx.glance.material)
@@ -166,4 +169,43 @@ dependencies {
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.crashlytics)
     implementation(libs.kotlinx.serialization.json)
+}
+// Copies each built APK to build/outputs/renamed_apks/<variant>/serg_weather_<versionCode>_<variant>.apk
+abstract class CopyRenamedApk : DefaultTask() {
+    @get:InputDirectory
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val input: DirectoryProperty
+
+    @get:OutputDirectory
+    abstract val output: DirectoryProperty
+
+    @get:Internal
+    abstract val builtArtifactsLoader: Property<BuiltArtifactsLoader>
+
+    @TaskAction
+    fun taskAction() {
+        val outputDir = output.get().asFile
+        outputDir.deleteRecursively()
+        outputDir.mkdirs()
+
+        val builtArtifacts = builtArtifactsLoader.get().load(input.get())
+            ?: throw GradleException("Cannot load APKs")
+
+        builtArtifacts.elements.forEach { artifact ->
+            val name = "serg_weather_${artifact.versionCode}_${builtArtifacts.variantName}.apk"
+            File(artifact.outputFile).copyTo(File(outputDir, name), overwrite = true)
+        }
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        val copyTask = tasks.register<CopyRenamedApk>(
+            "copyRenamedApkFor${variant.name.replaceFirstChar { it.uppercase() }}"
+        ) {
+            output.set(layout.buildDirectory.dir("outputs/renamed_apks/${variant.name}"))
+            builtArtifactsLoader.set(variant.artifacts.getBuiltArtifactsLoader())
+        }
+        variant.artifacts.use(copyTask).wiredWith { it.input }.toListenTo(SingleArtifact.APK)
+    }
 }

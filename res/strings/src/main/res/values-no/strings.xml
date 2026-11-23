@@ -1,0 +1,233 @@
+<resources>
+    <!--    Common-->
+    <string name="app_name" translatable="false">Serg Weather</string>
+    <string name="no_connection">Ingen internetanslutning</string>
+    <string name="not_able_to_fetch">Kan inte hämta data från servern\n Försök igen senare</string>
+    <string name="exception_details">Feldetaljer %1$s</string>
+    <string name="now">nu</string>
+    <string name="refresh">Uppdatera</string>
+
+    <string name="connection_restored">Anslutning återställd!</string>
+    <string name="no_network_connection">Ingen nätverksanslutning!</string>
+
+    <string name="last_updated_value">Senast uppdaterad: %1$s</string>
+
+    <string name="today_value">Idag %1$s</string>
+    <string name="yesterday_value">Igår %1$s</string>
+
+    <string name="enter_city_name">Ange stads- eller platsnamn</string>
+    <string name="eg_city_name">t.ex. London</string>
+
+    <string name="weather_in">Väder i</string>
+
+    <string name="no_weather_data_available">Ingen väderdata tillgänglig</string>
+    <string name="please_allow_us_to_get_location_access">Tillåt oss att få åtkomst till platsen</string>
+    <string name="click_here_to_change_it_in_settings">Klicka här för att ändra det i inställningarna</string>
+    <string name="or_find_city_manually">Eller hitta stad manuellt</string>
+
+    <string name="how_often_update_weather_data">Hur ofta ska väderdata uppdateras?</string>
+    <string name="weather_will_be_updated_every_value">Vädret uppdateras var %1$d timme</string>
+
+    <string name="look_for_the_place">Sök efter platsen</string>
+    <string name="favourite_places">Favoritplatser</string>
+    <string name="are_you_looking_for_one_of_this">Letar du efter en av dessa?</string>
+
+    <string name="error_we_cant_show_you_a_weather">Vi kan inte visa dig vädret</string>
+    <string name="error_check_connection_or_try_again_later">Kontrollera internetanslutningen eller försök igen senare</string>
+    <string name="error_no_results_found">Inga resultat hittades</string>
+
+    <string name="starts_at">Börjar kl</string>
+    <string name="end_at">Slutar kl</string>
+
+    <string name="feels_like">Känns som: %1$s</string>
+    <string name="precipitation_probability">Sannolikhet för nederbörd: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Inställningar</string>
+    <string name="use_dark_mode">Använd mörkt läge</string>
+    <string name="app_language">App-språk</string>
+    <string name="choose_app_language">Velg språk for app-grensesnittet</string>
+    <string name="app_can_send_you_notifications">Nu kan appen skicka meddelanden till dig</string>
+    <string name="app_can_not_send_you_notifications">Nu kan inte appen skicka meddelanden till dig</string>
+    <string name="tap_to_turn_it_on">Tryck om du vill stänga av det</string>
+    <string name="tap_to_turn_it_off">Tryck om du vill slå på det</string>
+    <string name="update_weather_in_background">Uppdatera väder i bakgrunden</string>
+    <string name="allow_get_updates_consumes_traffic">Tillåt kartan att hämta data om väder i bakgrunden. Det kommer att förbruka viss nätverkstrafik</string>
+    <string name="location_is_on">Just nu har applikationen åtkomst till din enhets plats</string>
+    <string name="location_is_off">Just nu har inte applikationen åtkomst till din enhets plats</string>
+    <string name="fetch_weather_every_morning">Hämta väder varje morgon</string>
+    <string name="show_notifications_when_updated">Visa vädermeddelanden när uppdatering tas emot</string>
+    <string name="show_widget_settings">Visa widgetinställningar</string>
+    <string name="settings_current_app_version">Appversion: %1$s</string>
+    <string name="show_alerts">Vädervarningar</string>
+    <string name="show_alerts_desc">Visa extrema vädervarningar på huvudskärmen</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Widgetinställningar</string>
+    <string name="widget_settings_color">Widgetfärg</string>
+    <string name="pick_color">Välj färg</string>
+    <string name="enter_color_code">Ange färgkod</string>
+    <string name="color_code_format">I XXXXX-format</string>
+    <string name="widget_settings_preview">Förhandsgranskning av widget</string>
+    <string name="widget_settings_big_font_size">Widgetens huvudtextstorlek</string>
+    <string name="widget_settings_small_font_size">Widgetens extra infotextstorlek</string>
+    <string name="widget_settings_system_data_label">Visa systemdata</string>
+    <string name="widget_settings_system_data_desc">Det här alternativet visar senaste gången väderdata hämtades och widgeten uppdaterades.\nDet kan hjälpa till att förstå om widgeten fungerar korrekt eller inte</string>
+    <string name="widget_settings_weather_changes_label">Visa varningar för väderändringar</string>
+    <string name="widget_settings_weather_changes_desc">Varna dig om regn, snö eller åska nästa timme</string>
+    <string name="widget_settings_bottom_padding">Utrymme mellan rader</string>
+    <string name="widget_settings_icon_size">Väderikonens storlek</string>
+    <string name="widget_settings_bad_weather_example">Kraftigt regn</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Måttenheter</string>
+
+    <string name="units_metric_title">Metrisk</string>
+    <string name="units_imperial_title">Imperial</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Temperatur i Celsius, vindhastighet i meter/sekund</string>
+    <string name="units_imperial_description">Temperatur i Fahrenheit och vindhastighet i miles/timme</string>
+    <string name="units_kelvin_description">Temperatur i Kelvin och vindhastighet i meter/sekund</string>
+
+    <string name="units_metric_degrees" translatable="false">℃</string>
+    <string name="units_imperial_degrees" translatable="false">℉</string>
+    <string name="units_kelvin_degrees" translatable="false">K</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">UV-index: %1$s</string>
+    <string name="ultraviolet_index">Ultraviolett index</string>
+    <string name="uvi_low">Låg</string>
+    <string name="uvi_moderate">Måttlig</string>
+    <string name="uvi_high">Hög</string>
+    <string name="uvi_very_high">Mycket hög</string>
+    <string name="uvi_extreme">Extrem</string>
+
+    <string name="uiv_low_description">Låg fara från solens UV-strålar för genomsnittspersonen</string>
+    <string name="uiv_moderate_description">Måttlig risk för skada från oskyddad solexponering</string>
+    <string name="uiv_high_description">Hög risk för skada från oskyddad solexponering. Skydd mot hud- och ögonskador behövs</string>
+    <string name="uiv_very_high_description">Mycket hög risk för skada från oskyddad solexponering. Var extra försiktig eftersom oskyddad hud och ögon kommer att skadas och kan brännas snabbt</string>
+    <string name="uiv_extreme_description">Extrem risk för skada från oskyddad solexponering. Var mycket försiktig eftersom oskyddad hud och ögon kan brännas på några minuter</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Luftkvalitet: %1$s</string>
+    <string name="aqi_good">Bra</string>
+    <string name="aqi_fair">Hygglig</string>
+    <string name="aqi_moderate">Måttlig</string>
+    <string name="aqi_poor">Dålig</string>
+    <string name="aqi_very_poor">Mycket dålig</string>
+
+    <string name="aqi_eu_index_1">Bra</string>
+    <string name="aqi_eu_index_2">Hygglig</string>
+    <string name="aqi_eu_index_3">Måttlig</string>
+    <string name="aqi_eu_index_4">Dålig</string>
+    <string name="aqi_eu_index_5">Mycket dålig</string>
+    <string name="aqi_eu_index_6">Extremt dålig</string>
+    <string name="aqi_eu_index_unknown">Okänd</string>
+    <string name="aqi_eu_general_pop_desc_1">Luftkvaliteten är bra. Njut av dina vanliga utomhusaktiviteter</string>
+    <string name="aqi_eu_general_pop_desc_2">Njut av dina vanliga utomhusaktiviteter</string>
+    <string name="aqi_eu_general_pop_desc_3">Njut av dina vanliga utomhusaktiviteter</string>
+    <string name="aqi_eu_general_pop_desc_4">Överväg att minska intensiva aktiviteter utomhus om du upplever symtom som ömma ögon, hosta eller ont i halsen</string>
+    <string name="aqi_eu_general_pop_desc_5">Överväg att minska intensiva aktiviteter utomhus om du upplever symtom som ömma ögon, hosta eller ont i halsen	</string>
+    <string name="aqi_eu_general_pop_desc_6">Minska fysiska aktiviteter utomhus.	</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Luftkvaliteten är bra. Njut av dina vanliga utomhusaktiviteter</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Njut av dina vanliga utomhusaktiviteter</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Överväg att minska intensiva utomhusaktiviteter om du upplever symtom</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Överväg att minska fysiska aktiviteter, särskilt utomhus, särskilt om du upplever symtom</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Minska fysiska aktiviteter, särskilt utomhus, särskilt om du upplever symtom</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Undvik fysiska aktiviteter utomhus</string>
+
+    <string name="aqi_index">Luftkvalitetsindex</string>
+    <string name="aqi_general_population">Allmän befolkning</string>
+    <string name="aqi_sensitive_population">Känsliga befolkningsgrupper</string>
+    <string name="aqi_based_on_eu_calc">Skalad med europeiskt luftkvalitetsindex, klicka för mer info</string>
+    <string name="aqi_eu_link" translatable="false">https://airindex.eea.europa.eu/AQI/index.html#</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Kvävedioxid</string>
+    <string name="aqi_no2_link">https://en.wikipedia.org/wiki/Nitrogen_dioxide</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozon</string>
+    <string name="aqi_o3_link">https://en.wikipedia.org/wiki/Ozone</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Svaveldioxid</string>
+    <string name="aqi_so2_link">https://en.wikipedia.org/wiki/Sulfur_dioxide</string>
+    <string name="aqi_pm25">Koncentration av PM2.5</string>
+    <string name="aqi_pm25_desc">Fina partiklar</string>
+    <string name="aqi_pm25_link">https://en.wikipedia.org/wiki/Particulates</string>
+    <string name="aqi_pm10">Koncentration av PM10</string>
+    <string name="aqi_pm10_desc">Grova partiklar</string>
+    <string name="aqi_pm10_link">https://en.wikipedia.org/wiki/Particulates#Size,_shape,_and_solubility_matter</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Väderändringar förväntade: %1$s</string>
+    <string name="widget_last_updated">Senast uppdaterad %1$s</string>
+    <string name="widget_last_recomposition">Senast ritad om %1$s</string>
+
+    <string name="local_time">Lokal tid: %1$s</string>
+
+    <string name="wind">Vind</string>
+    <string name="humidity">Luftfuktighet</string>
+    <string name="pressure">Tryck</string>
+    <string name="wind_value">Vindhastighet: %1$.1f %2$s</string>
+    <string name="humidity_value">Luftfuktighet: %1$d%%</string>
+    <string name="pressure_value">Tryck: %1$d</string>
+    <string name="precipitation_probability_value">Sannolikhet för nederbörd: %1$d%%</string>
+    <string name="precipitation_amount_value">Nederbördsmängd: %1$dmm</string>
+
+    <string name="sunrise">Soluppgång</string>
+
+    <string name="morning_value">Morgon: %1$.0f%2$s</string>
+    <string name="day_value">Dag: %1$.0f%2$s</string>
+    <string name="evening_value">Kväll: %1$.0f%2$s</string>
+    <string name="night_value">Natt: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Dagens max: %1$.0f%2$s</string>
+    <string name="daily_min_value">Dagens min: %1$.0f%2$s</string>
+    <string name="feels_max_value">Känns max: %1$.0f%2$s</string>
+    <string name="feels_min_value">Känns min: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Soluppgång: %1$s</string>
+    <string name="sunset_value">Solnedgång: %1$s</string>
+
+    <string name="hourly">Timvis</string>
+    <string name="daily">Dagligen</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Välkommen</string>
+    <string name="search_city">Sök plats efter namn</string>
+    <string name="turn_on_geolocation">Aktivera geolokalisering</string>
+    <string name="welcome_desc_breaks" translatable="false">%2$s%3$s
+    </string>
+    <string name="welcome_desc">Välkommen till Serg Weather App\n\nVi har två olika alternativ för att få väderdata
+        \n\nDet första är att ange namnet på platsen du är intresserad av.
+        \n\nDet andra är att låta appen kontrollera din enhets geoposition. Detta kan vara mer exakt än det tidigare
+    </string>
+    <string name="welc_app">Välkommen till Serg Weather App\n\nVi har två olika alternativ för att få väderdata\n\n</string>
+    <string name="welc_f">är att ange namnet på platsen du är intresserad av.\n\n</string>
+    <string name="welc_s">är att låta appen kontrollera din enhets geoposition. Detta kan vara mer exakt än det tidigare</string>
+    <string name="first">Första </string>
+    <string name="second">Andra </string>
+
+    <string name="degree_sign" translatable="false">°</string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Väderikon</string>
+    <string name="accessibility_desc_search_icon">Sök</string>
+    <string name="accessibility_desc_settings_icon">Inställningar</string>
+    <string name="accessibility_desc_thermometer_icon">Inställningar</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Lägg till i favoriter</string>
+    <string name="accessibility_desc_delete_favourite_icon">Ta bort favorit</string>
+    <string name="accessibility_desc_clear_field_icon">Rensa fält</string>
+    <string name="accessibility_desc_position_icon">Position</string>
+    <string name="accessibility_desc_info_icon">Info</string>
+    <string name="accessibility_desc_description_icon">Beskrivningsikon</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Språkvalg</string>
+    <string name="language_system">Systemstandard</string>
+</resources>

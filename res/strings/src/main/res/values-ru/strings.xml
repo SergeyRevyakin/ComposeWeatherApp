@@ -44,6 +44,8 @@
     <!--    Settings Screen-->
     <string name="settings">Настройки</string>
     <string name="use_dark_mode">Использовать тёмную тему</string>
+    <string name="app_language">Язык приложения</string>
+    <string name="choose_app_language">Выберите язык для интерфейса приложения</string>
     <string name="app_can_send_you_notifications">Теперь приложение может отправлять вам уведомления</string>
     <string name="app_can_not_send_you_notifications">Теперь приложение не может отправлять вам уведомления</string>
     <string name="tap_to_turn_it_on">Нажмите, если хотите включить</string>
@@ -225,4 +227,8 @@
     <string name="accessibility_desc_position_icon">Позиция</string>
     <string name="accessibility_desc_info_icon">Информация</string>
     <string name="accessibility_desc_description_icon">Иконка описания</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Выбор языка</string>
+    <string name="language_system">Системный по умолчанию</string>
 </resources>

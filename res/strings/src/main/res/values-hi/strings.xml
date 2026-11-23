@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">इंटरनेट कनेक्शन नहीं</string>
+    <string name="not_able_to_fetch">सर्वर से डेटा प्राप्त करने में असमर्थ\n कृपया बाद में पुनः प्रयास करें</string>
+    <string name="exception_details">त्रुटि विवरण %1$s</string>
+    <string name="now">अभी</string>
+    <string name="refresh">रीफ्रेश करें</string>
+
+    <string name="connection_restored">कनेक्शन बहाल हो गया!</string>
+    <string name="no_network_connection">नेटवर्क कनेक्शन नहीं!</string>
+
+    <string name="last_updated_value">अंतिम अपडेट: %1$s</string>
+
+    <string name="today_value">आज %1$s</string>
+    <string name="yesterday_value">कल %1$s</string>
+
+    <string name="enter_city_name">शहर या स्थान का नाम दर्ज करें</string>
+    <string name="eg_city_name">उदा. लंदन</string>
+
+    <string name="weather_in">मौसम</string>
+
+    <string name="no_weather_data_available">कोई मौसम डेटा उपलब्ध नहीं</string>
+    <string name="please_allow_us_to_get_location_access">कृपया हमें स्थान तक पहुंच की अनुमति दें</string>
+    <string name="click_here_to_change_it_in_settings">सेटिंग्स में बदलने के लिए यहां क्लिक करें</string>
+    <string name="or_find_city_manually">या मैन्युअल रूप से शहर खोजें</string>
+
+    <string name="how_often_update_weather_data">मौसम डेटा कितनी बार अपडेट करें?</string>
+    <string name="weather_will_be_updated_every_value">मौसम हर %1$d घंटे में अपडेट किया जाएगा</string>
+
+    <string name="look_for_the_place">स्थान खोजें</string>
+    <string name="favourite_places">पसंदीदा स्थान</string>
+    <string name="are_you_looking_for_one_of_this">क्या आप इनमें से किसी एक को ढूंढ रहे हैं?</string>
+
+    <string name="error_we_cant_show_you_a_weather">हम आपको मौसम नहीं दिखा सकते</string>
+    <string name="error_check_connection_or_try_again_later">इंटरनेट कनेक्शन जांचें या बाद में पुनः प्रयास करें</string>
+    <string name="error_no_results_found">कोई परिणाम नहीं मिला</string>
+
+    <string name="starts_at">शुरू होता है</string>
+    <string name="end_at">समाप्त होता है</string>
+
+    <string name="feels_like">महसूस होता है: %1$s</string>
+    <string name="precipitation_probability">वर्षा की संभावना: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">सेटिंग्स</string>
+    <string name="use_dark_mode">डार्क मोड का उपयोग करें</string>
+    <string name="app_language">ऐप की भाषा</string>
+    <string name="choose_app_language">ऐप इंटरफ़ेस के लिए भाषा चुनें</string>
+    <string name="app_can_send_you_notifications">अब ऐप आपको सूचनाएं भेज सकता है</string>
+    <string name="app_can_not_send_you_notifications">अब ऐप आपको सूचनाएं नहीं भेज सकता</string>
+    <string name="tap_to_turn_it_on">बंद करने के लिए टैप करें</string>
+    <string name="tap_to_turn_it_off">चालू करने के लिए टैप करें</string>
+    <string name="update_weather_in_background">पृष्ठभूमि में मौसम अपडेट करें</string>
+    <string name="allow_get_updates_consumes_traffic">ऐप को पृष्ठभूमि में मौसम के बारे में डेटा प्राप्त करने की अनुमति दें। यह कुछ नेटवर्क ट्रैफ़िक का उपभोग करेगा</string>
+    <string name="location_is_on">ऐप के पास अभी आपके डिवाइस की स्थिति तक पहुंच है</string>
+    <string name="location_is_off">ऐप के पास अभी आपके डिवाइस की स्थिति तक पहुंच नहीं है</string>
+    <string name="fetch_weather_every_morning">हर सुबह मौसम प्राप्त करें</string>
+    <string name="show_notifications_when_updated">अपडेट प्राप्त होने पर मौसम सूचनाएं दिखाएं</string>
+    <string name="show_widget_settings">विजेट सेटिंग्स दिखाएं</string>
+    <string name="settings_current_app_version">ऐप संस्करण: %1$s</string>
+    <string name="show_alerts">मौसम अलर्ट</string>
+    <string name="show_alerts_desc">मुख्य स्क्रीन पर अत्यधिक मौसम अलर्ट दिखाएं</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">विजेट सेटिंग्स</string>
+    <string name="widget_settings_color">विजेट रंग</string>
+    <string name="pick_color">रंग चुनें</string>
+    <string name="enter_color_code">रंग कोड दर्ज करें</string>
+    <string name="color_code_format">XXXXX प्रारूप में</string>
+    <string name="widget_settings_preview">विजेट पूर्वावलोकन</string>
+    <string name="widget_settings_big_font_size">विजेट मुख्य टेक्स्ट आकार</string>
+    <string name="widget_settings_small_font_size">विजेट अतिरिक्त जानकारी टेक्स्ट आकार</string>
+    <string name="widget_settings_system_data_label">सिस्टम डेटा दिखाएं</string>
+    <string name="widget_settings_system_data_desc">यह विकल्प अंतिम बार दिखाता है जब मौसम डेटा प्राप्त किया गया था और विजेट अपडेट किया गया था।\nयह समझने में मदद कर सकता है कि विजेट सही ढंग से काम कर रहा है या नहीं</string>
+    <string name="widget_settings_weather_changes_label">मौसम परिवर्तन चेतावनी दिखाएं</string>
+    <string name="widget_settings_weather_changes_desc">अगले घंटे में बारिश, बर्फ या गरज के साथ बारिश के बारे में आपको चेतावनी देता है</string>
+    <string name="widget_settings_bottom_padding">पंक्तियों के बीच स्थान</string>
+    <string name="widget_settings_icon_size">मौसम आइकन आकार</string>
+    <string name="widget_settings_bad_weather_example">भारी बारिश</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">माप इकाइयां</string>
+
+    <string name="units_metric_title">मीट्रिक</string>
+    <string name="units_imperial_title">इम्पीरियल</string>
+    <string name="units_kelvin_title">केल्विन</string>
+
+    <string name="units_metric_description">सेल्सियस में तापमान, हवा की गति मीटर/सेकंड में</string>
+    <string name="units_imperial_description">फारेनहाइट में तापमान और हवा की गति मील/घंटा में</string>
+    <string name="units_kelvin_description">केल्विन में तापमान और हवा की गति मीटर/सेकंड में</string>
+
+    <string name="units_metric_wind_speed">मी/से</string>
+    <string name="units_imperial_wind_speed">मील/घंटा</string>
+    <string name="units_kelvin_wind_speed">मी/से</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">यूवी सूचकांक: %1$s</string>
+    <string name="ultraviolet_index">पराबैंगनी सूचकांक</string>
+    <string name="uvi_low">कम</string>
+    <string name="uvi_moderate">मध्यम</string>
+    <string name="uvi_high">उच्च</string>
+    <string name="uvi_very_high">बहुत उच्च</string>
+    <string name="uvi_extreme">अत्यधिक</string>
+
+    <string name="uiv_low_description">औसत व्यक्ति के लिए सूर्य की यूवी किरणों से कम खतरा</string>
+    <string name="uiv_moderate_description">असुरक्षित सूर्य के संपर्क से मध्यम जोखिम</string>
+    <string name="uiv_high_description">असुरक्षित सूर्य के संपर्क से उच्च जोखिम। त्वचा और आंखों की क्षति से सुरक्षा की आवश्यकता है</string>
+    <string name="uiv_very_high_description">असुरक्षित सूर्य के संपर्क से बहुत अधिक जोखिम। अतिरिक्त सावधानी बरतें क्योंकि असुरक्षित त्वचा और आंखें क्षतिग्रस्त हो जाएंगी और जल्दी जल सकती हैं</string>
+    <string name="uiv_extreme_description">असुरक्षित सूर्य के संपर्क से अत्यधिक जोखिम। सभी सावधानियां बरतें क्योंकि असुरक्षित त्वचा और आंखें मिनटों में जल सकती हैं</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">वायु गुणवत्ता: %1$s</string>
+    <string name="aqi_good">अच्छा</string>
+    <string name="aqi_fair">ठीक</string>
+    <string name="aqi_moderate">मध्यम</string>
+    <string name="aqi_poor">खराब</string>
+    <string name="aqi_very_poor">बहुत खराब</string>
+
+    <string name="aqi_eu_index_1">अच्छा</string>
+    <string name="aqi_eu_index_2">ठीक</string>
+    <string name="aqi_eu_index_3">मध्यम</string>
+    <string name="aqi_eu_index_4">खराब</string>
+    <string name="aqi_eu_index_5">बहुत खराब</string>
+    <string name="aqi_eu_index_6">अत्यंत खराब</string>
+    <string name="aqi_eu_index_unknown">अज्ञात</string>
+    <string name="aqi_eu_general_pop_desc_1">वायु गुणवत्ता अच्छी है। अपनी सामान्य बाहरी गतिविधियों का आनंद लें</string>
+    <string name="aqi_eu_general_pop_desc_2">अपनी सामान्य बाहरी गतिविधियों का आनंद लें</string>
+    <string name="aqi_eu_general_pop_desc_3">अपनी सामान्य बाहरी गतिविधियों का आनंद लें</string>
+    <string name="aqi_eu_general_pop_desc_4">यदि आप आंखों में दर्द, खांसी या गले में खराश जैसे लक्षणों का अनुभव करते हैं तो बाहर तीव्र गतिविधियों को कम करने पर विचार करें</string>
+    <string name="aqi_eu_general_pop_desc_5">यदि आप आंखों में दर्द, खांसी या गले में खराश जैसे लक्षणों का अनुभव करते हैं तो बाहर तीव्र गतिविधियों को कम करने पर विचार करें</string>
+    <string name="aqi_eu_general_pop_desc_6">बाहर शारीरिक गतिविधियों को कम करें</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">वायु गुणवत्ता अच्छी है। अपनी सामान्य बाहरी गतिविधियों का आनंद लें</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">अपनी सामान्य बाहरी गतिविधियों का आनंद लें</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">यदि आप लक्षणों का अनुभव करते हैं तो बाहर तीव्र गतिविधियों को कम करने पर विचार करें</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">यदि आप लक्षणों का अनुभव करते हैं तो विशेष रूप से बाहर शारीरिक गतिविधियों को कम करने पर विचार करें</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">यदि आप लक्षणों का अनुभव करते हैं तो विशेष रूप से बाहर शारीरिक गतिविधियों को कम करें</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">बाहर शारीरिक गतिविधियों से बचें</string>
+
+    <string name="aqi_index">वायु गुणवत्ता सूचकांक</string>
+    <string name="aqi_general_population">सामान्य जनसंख्या</string>
+    <string name="aqi_sensitive_population">संवेदनशील जनसंख्या</string>
+    <string name="aqi_based_on_eu_calc">यूरोपीय वायु गुणवत्ता सूचकांक के साथ मापा गया, अधिक जानकारी के लिए क्लिक करें</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">नाइट्रोजन डाइऑक्साइड</string>
+    <string name="aqi_no2_link">https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A4%A8_%E0%A4%A1%E0%A4%BE%E0%A4%87%E0%A4%91%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A1</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">ओजोन</string>
+    <string name="aqi_o3_link">https://hi.wikipedia.org/wiki/%E0%A4%93%E0%A4%9C%E0%A5%8B%E0%A4%A8</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">सल्फर डाइऑक्साइड</string>
+    <string name="aqi_so2_link">https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%B2%E0%A5%8D%E0%A4%AB%E0%A4%B0_%E0%A4%A1%E0%A4%BE%E0%A4%87%E0%A4%91%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A1</string>
+    <string name="aqi_pm25">PM2.5 सांद्रता</string>
+    <string name="aqi_pm25_desc">सूक्ष्म कण पदार्थ</string>
+    <string name="aqi_pm25_link">https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%A3%E0%A4%BF%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5</string>
+    <string name="aqi_pm10">PM10 सांद्रता</string>
+    <string name="aqi_pm10_desc">मोटे कण पदार्थ</string>
+    <string name="aqi_pm10_link">https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%A3%E0%A4%BF%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">अपेक्षित मौसम परिवर्तन: %1$s</string>
+    <string name="widget_last_updated">अंतिम अपडेट %1$s</string>
+    <string name="widget_last_recomposition">अंतिम पुनर्रचना %1$s</string>
+
+    <string name="local_time">स्थानीय समय: %1$s</string>
+
+    <string name="wind">हवा</string>
+    <string name="humidity">आर्द्रता</string>
+    <string name="pressure">दबाव</string>
+    <string name="wind_value">हवा की गति: %1$.1f %2$s</string>
+    <string name="humidity_value">आर्द्रता: %1$d%%</string>
+    <string name="pressure_value">दबाव: %1$d</string>
+    <string name="precipitation_probability_value">वर्षा की संभावना: %1$d%%</string>
+    <string name="precipitation_amount_value">वर्षा की मात्रा: %1$dमिमी</string>
+
+    <string name="sunrise">सूर्योदय</string>
+
+    <string name="morning_value">सुबह: %1$.0f%2$s</string>
+    <string name="day_value">दिन: %1$.0f%2$s</string>
+    <string name="evening_value">शाम: %1$.0f%2$s</string>
+    <string name="night_value">रात: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">दैनिक अधिकतम: %1$.0f%2$s</string>
+    <string name="daily_min_value">दैनिक न्यूनतम: %1$.0f%2$s</string>
+    <string name="feels_max_value">महसूस अधिकतम: %1$.0f%2$s</string>
+    <string name="feels_min_value">महसूस न्यूनतम: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">सूर्योदय: %1$s</string>
+    <string name="sunset_value">सूर्यास्त: %1$s</string>
+
+    <string name="hourly">प्रति घंटा</string>
+    <string name="daily">दैनिक</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">स्वागत है</string>
+    <string name="search_city">नाम से स्थान खोजें</string>
+    <string name="turn_on_geolocation">भूगर्भीय स्थिति चालू करें</string>
+    <string name="welcome_desc">Serg मौसम ऐप में आपका स्वागत है\n\nमौसम डेटा प्राप्त करने के लिए हमारे पास दो अलग-अलग विकल्प हैं
+        \n\nपहला उस स्थान का नाम दर्ज करना है जिसमें आप रुचि रखते हैं।
+        \n\nदूसरा ऐप को आपके डिवाइस की भू-स्थिति की जांच करने देना है। यह पिछले से अधिक सटीक हो सकता है
+    </string>
+    <string name="welc_app">Serg मौसम ऐप में आपका स्वागत है\n\nमौसम डेटा प्राप्त करने के लिए हमारे पास दो अलग-अलग विकल्प हैं\n\n</string>
+    <string name="welc_f">एक उस स्थान का नाम दर्ज करना है जिसमें आप रुचि रखते हैं।\n\n</string>
+    <string name="welc_s">दूसरा ऐप को आपके डिवाइस की भू-स्थिति की जांच करने देना है। यह पिछले से अधिक सटीक हो सकता है</string>
+    <string name="first">पहला </string>
+    <string name="second">दूसरा </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">मौसम आइकन</string>
+    <string name="accessibility_desc_search_icon">खोजें</string>
+    <string name="accessibility_desc_settings_icon">सेटिंग्स</string>
+    <string name="accessibility_desc_thermometer_icon">थर्मामीटर</string>
+    <string name="accessibility_desc_add_to_favourite_icon">पसंदीदा में जोड़ें</string>
+    <string name="accessibility_desc_delete_favourite_icon">पसंदीदा हटाएं</string>
+    <string name="accessibility_desc_clear_field_icon">फ़ील्ड साफ़ करें</string>
+    <string name="accessibility_desc_position_icon">स्थिति</string>
+    <string name="accessibility_desc_info_icon">जानकारी</string>
+    <string name="accessibility_desc_description_icon">विवरण आइकन</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">भाषा चयन</string>
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
+</resources>

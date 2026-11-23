@@ -29,6 +29,8 @@ interface DataStoreDataSource {
 
     val isWeatherAlertsEnabled: Flow<Boolean>
 
+    val selectedLanguage: Flow<String>
+
     suspend fun saveDarkMode(isDark: Boolean)
 
     suspend fun saveFetchFrequency(positionInList: Int)
@@ -52,4 +54,6 @@ interface DataStoreDataSource {
     suspend fun saveWidgetIconSize(iconSize: Int)
 
     suspend fun saveWeatherAlertsEnabled(isEnabled: Boolean)
+
+    suspend fun saveLanguage(languageCode: String)
 }

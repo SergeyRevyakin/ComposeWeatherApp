@@ -11,6 +11,7 @@ object Constants {
         const val MEASUREMENT_UNITS = "MEASUREMENT_UNITS"
         const val IS_USER_NOTIFICATIONS_ON = "IS_USER_NOTIFICATIONS_ON"
         const val IS_ALERTS_ON = "IS_ALERTS_ON"
+        const val LANGUAGE = "LANGUAGE"
     }
 
     object WidgetSettings {

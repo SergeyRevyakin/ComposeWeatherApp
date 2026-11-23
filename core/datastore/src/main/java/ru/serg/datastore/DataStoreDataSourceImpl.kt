@@ -9,6 +9,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
@@ -26,6 +27,7 @@ class DataStoreDataSourceImpl @Inject constructor(
         val IS_USER_NOTIFICATIONS_ON =
             booleanPreferencesKey(Constants.AppSettings.IS_USER_NOTIFICATIONS_ON)
         val IS_ALERTS_ON = booleanPreferencesKey(Constants.AppSettings.IS_ALERTS_ON)
+        val LANGUAGE = stringPreferencesKey(Constants.AppSettings.LANGUAGE)
 
         //Widget settings
         val WIDGET_COLOR = longPreferencesKey(Constants.WidgetSettings.WIDGET_COLOR_CODE)
@@ -175,6 +177,16 @@ class DataStoreDataSourceImpl @Inject constructor(
     override suspend fun saveWidgetIconSize(iconSize: Int) {
         dataStore.edit {
             it[WIDGET_SETTINGS_ICON_SIZE] = iconSize
+        }
+    }
+
+    override val selectedLanguage: Flow<String> = dataStore.data.map {
+        it[LANGUAGE] ?: "system"
+    }.distinctUntilChanged()
+
+    override suspend fun saveLanguage(languageCode: String) {
+        dataStore.edit {
+            it[LANGUAGE] = languageCode
         }
     }
 }

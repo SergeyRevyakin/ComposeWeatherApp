@@ -6,6 +6,7 @@ import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
 import kotlinx.coroutines.FlowPreview
+import ru.serg.navigation.nav3.LanguageSelectionScreenNav
 import ru.serg.navigation.nav3.SettingsScreenNav
 import ru.serg.navigation.nav3.WidgetSettingsScreenNav
 import ru.serg.settings_feature.screen.SettingsScreen
@@ -22,6 +23,11 @@ fun EntryProviderScope<NavKey>.SettingsScreenNavigation(
             navigateToWidgetSettings = {
                 backStack.add(
                     WidgetSettingsScreenNav
+                )
+            },
+            navigateToLanguageSelection = {
+                backStack.add(
+                    LanguageSelectionScreenNav
                 )
             }
         )

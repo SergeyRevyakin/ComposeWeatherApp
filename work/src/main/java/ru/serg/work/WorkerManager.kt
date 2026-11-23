@@ -12,6 +12,8 @@ class WorkerManager @Inject constructor(
 
     fun isWorkerSet() = WeatherWorker.isWeatherWorkerSet(context)
 
+    fun isWorkerBroken() = WeatherWorker.isWeatherWorkerBroken(context)
+
     suspend fun disableWeatherWorker() = WeatherWorker.cancelPeriodicWork(context)
 
 }

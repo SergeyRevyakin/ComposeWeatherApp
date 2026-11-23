@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">Χωρίς σύνδεση στο Διαδίκτυο</string>
+    <string name="not_able_to_fetch">Δεν είναι δυνατή η λήψη δεδομένων από τον διακομιστή\n Δοκιμάστε ξανά αργότερα</string>
+    <string name="exception_details">Λεπτομέρειες σφάλματος %1$s</string>
+    <string name="now">τώρα</string>
+    <string name="refresh">Ανανέωση</string>
+
+    <string name="connection_restored">Η σύνδεση αποκαταστάθηκε!</string>
+    <string name="no_network_connection">Χωρίς σύνδεση δικτύου!</string>
+
+    <string name="last_updated_value">Τελευταία ενημέρωση: %1$s</string>
+
+    <string name="today_value">Σήμερα %1$s</string>
+    <string name="yesterday_value">Χθες %1$s</string>
+
+    <string name="enter_city_name">Εισαγάγετε όνομα πόλης ή τοποθεσίας</string>
+    <string name="eg_city_name">π.χ. Λονδίνο</string>
+
+    <string name="weather_in">Καιρός στο</string>
+
+    <string name="no_weather_data_available">Δεν υπάρχουν διαθέσιμα δεδομένα καιρού</string>
+    <string name="please_allow_us_to_get_location_access">Επιτρέψτε μας πρόσβαση στην τοποθεσία</string>
+    <string name="click_here_to_change_it_in_settings">Κάντε κλικ εδώ για αλλαγή στις ρυθμίσεις</string>
+    <string name="or_find_city_manually">Ή βρείτε την πόλη χειροκίνητα</string>
+
+    <string name="how_often_update_weather_data">Πόσο συχνά να ενημερώνονται τα δεδομένα καιρού;</string>
+    <string name="weather_will_be_updated_every_value">Ο καιρός θα ενημερώνεται κάθε %1$d ώρες</string>
+
+    <string name="look_for_the_place">Αναζήτηση τοποθεσίας</string>
+    <string name="favourite_places">Αγαπημένες τοποθεσίες</string>
+    <string name="are_you_looking_for_one_of_this">Ψάχνετε για ένα από αυτά;</string>
+
+    <string name="error_we_cant_show_you_a_weather">Δεν μπορούμε να σας δείξουμε τον καιρό</string>
+    <string name="error_check_connection_or_try_again_later">Ελέγξτε τη σύνδεση στο διαδίκτυο ή δοκιμάστε ξανά αργότερα</string>
+    <string name="error_no_results_found">Δεν βρέθηκαν αποτελέσματα</string>
+
+    <string name="starts_at">Αρχίζει στις</string>
+    <string name="end_at">Τελειώνει στις</string>
+
+    <string name="feels_like">Αίσθηση: %1$s</string>
+    <string name="precipitation_probability">Πιθανότητα βροχόπτωσης: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Ρυθμίσεις</string>
+    <string name="use_dark_mode">Χρήση σκούρας λειτουργίας</string>
+    <string name="app_language">Γλώσσα εφαρμογής</string>
+    <string name="choose_app_language">Επιλέξτε τη γλώσσα για τη διεπαφή της εφαρμογής</string>
+    <string name="app_can_send_you_notifications">Τώρα η εφαρμογή μπορεί να σας στείλει ειδοποιήσεις</string>
+    <string name="app_can_not_send_you_notifications">Τώρα η εφαρμογή δεν μπορεί να σας στείλει ειδοποιήσεις</string>
+    <string name="tap_to_turn_it_on">Πατήστε για απενεργοποίηση</string>
+    <string name="tap_to_turn_it_off">Πατήστε για ενεργοποίηση</string>
+    <string name="update_weather_in_background">Ενημέρωση καιρού στο παρασκήνιο</string>
+    <string name="allow_get_updates_consumes_traffic">Επιτρέψτε στην εφαρμογή να λαμβάνει δεδομένα για τον καιρό στο παρασκήνιο. Θα καταναλώσει κάποια κίνηση δικτύου</string>
+    <string name="location_is_on">Η εφαρμογή έχει πρόσβαση στην τοποθεσία της συσκευής σας</string>
+    <string name="location_is_off">Η εφαρμογή δεν έχει πρόσβαση στην τοποθεσία της συσκευής σας</string>
+    <string name="fetch_weather_every_morning">Λήψη καιρού κάθε πρωί</string>
+    <string name="show_notifications_when_updated">Εμφάνιση ειδοποιήσεων καιρού κατά τη λήψη ενημέρωσης</string>
+    <string name="show_widget_settings">Εμφάνιση ρυθμίσεων γραφικού στοιχείου</string>
+    <string name="settings_current_app_version">Έκδοση εφαρμογής: %1$s</string>
+    <string name="show_alerts">Ειδοποιήσεις καιρού</string>
+    <string name="show_alerts_desc">Εμφάνιση ειδοποιήσεων ακραίων καιρικών συνθηκών στην κύρια οθόνη</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Ρυθμίσεις γραφικού στοιχείου</string>
+    <string name="widget_settings_color">Χρώμα γραφικού στοιχείου</string>
+    <string name="pick_color">Επιλογή χρώματος</string>
+    <string name="enter_color_code">Εισάγετε κωδικό χρώματος</string>
+    <string name="color_code_format">Σε μορφή XXXXX</string>
+    <string name="widget_settings_preview">Προεπισκόπηση γραφικού στοιχείου</string>
+    <string name="widget_settings_big_font_size">Μέγεθος κύριου κειμένου γραφικού στοιχείου</string>
+    <string name="widget_settings_small_font_size">Μέγεθος κειμένου πρόσθετων πληροφοριών γραφικού στοιχείου</string>
+    <string name="widget_settings_system_data_label">Εμφάνιση δεδομένων συστήματος</string>
+    <string name="widget_settings_system_data_desc">Αυτή η επιλογή εμφανίζει την τελευταία φορά που ανακτήθηκαν τα δεδομένα καιρού και ενημερώθηκε το γραφικό στοιχείο.\nΜπορεί να βοηθήσει να κατανοήσετε αν το γραφικό στοιχείο λειτουργεί σωστά ή όχι</string>
+    <string name="widget_settings_weather_changes_label">Εμφάνιση προειδοποιήσεων αλλαγών καιρού</string>
+    <string name="widget_settings_weather_changes_desc">Σας ειδοποιεί για βροχή, χιόνι ή καταιγίδα στην επόμενη ώρα</string>
+    <string name="widget_settings_bottom_padding">Απόσταση μεταξύ γραμμών</string>
+    <string name="widget_settings_icon_size">Μέγεθος εικονιδίου καιρού</string>
+    <string name="widget_settings_bad_weather_example">Έντονη βροχή</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Μονάδες μέτρησης</string>
+
+    <string name="units_metric_title">Μετρικό</string>
+    <string name="units_imperial_title">Αυτοκρατορικό</string>
+    <string name="units_kelvin_title">Κέλβιν</string>
+
+    <string name="units_metric_description">Θερμοκρασία σε Κελσίου, ταχύτητα ανέμου σε μέτρα/δευτερόλεπτο</string>
+    <string name="units_imperial_description">Θερμοκρασία σε Φαρενάιτ και ταχύτητα ανέμου σε μίλια/ώρα</string>
+    <string name="units_kelvin_description">Θερμοκρασία σε Κέλβιν και ταχύτητα ανέμου σε μέτρα/δευτερόλεπτο</string>
+
+    <string name="units_metric_wind_speed">μ/δ</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">μ/δ</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">Δείκτης UV: %1$s</string>
+    <string name="ultraviolet_index">Δείκτης υπεριώδους ακτινοβολίας</string>
+    <string name="uvi_low">Χαμηλός</string>
+    <string name="uvi_moderate">Μέτριος</string>
+    <string name="uvi_high">Υψηλός</string>
+    <string name="uvi_very_high">Πολύ υψηλός</string>
+    <string name="uvi_extreme">Ακραίος</string>
+
+    <string name="uiv_low_description">Χαμηλός κίνδυνος από τις υπεριώδεις ακτίνες του ήλιου για τον μέσο άνθρωπο</string>
+    <string name="uiv_moderate_description">Μέτριος κίνδυνος βλάβης από την απροστάτευτη έκθεση στον ήλιο</string>
+    <string name="uiv_high_description">Υψηλός κίνδυνος βλάβης από την απροστάτευτη έκθεση στον ήλιο. Απαιτείται προστασία από βλάβη δέρματος και ματιών</string>
+    <string name="uiv_very_high_description">Πολύ υψηλός κίνδυνος βλάβης από την απροστάτευτη έκθεση στον ήλιο. Λάβετε επιπλέον προφυλάξεις επειδή το απροστάτευτο δέρμα και τα μάτια θα βλαφτούν και μπορούν να καούν γρήγορα</string>
+    <string name="uiv_extreme_description">Ακραίος κίνδυνος βλάβης από την απροστάτευτη έκθεση στον ήλιο. Λάβετε όλες τις προφυλάξεις επειδή το απροστάτευτο δέρμα και τα μάτια μπορούν να καούν σε λίγα λεπτά</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Ποιότητα αέρα: %1$s</string>
+    <string name="aqi_good">Καλή</string>
+    <string name="aqi_fair">Μέτρια</string>
+    <string name="aqi_moderate">Μέτρια</string>
+    <string name="aqi_poor">Κακή</string>
+    <string name="aqi_very_poor">Πολύ κακή</string>
+
+    <string name="aqi_eu_index_1">Καλή</string>
+    <string name="aqi_eu_index_2">Μέτρια</string>
+    <string name="aqi_eu_index_3">Μέτρια</string>
+    <string name="aqi_eu_index_4">Κακή</string>
+    <string name="aqi_eu_index_5">Πολύ κακή</string>
+    <string name="aqi_eu_index_6">Εξαιρετικά κακή</string>
+    <string name="aqi_eu_index_unknown">Άγνωστη</string>
+    <string name="aqi_eu_general_pop_desc_1">Η ποιότητα του αέρα είναι καλή. Απολαύστε τις συνηθισμένες υπαίθριες δραστηριότητές σας</string>
+    <string name="aqi_eu_general_pop_desc_2">Απολαύστε τις συνηθισμένες υπαίθριες δραστηριότητές σας</string>
+    <string name="aqi_eu_general_pop_desc_3">Απολαύστε τις συνηθισμένες υπαίθριες δραστηριότητές σας</string>
+    <string name="aqi_eu_general_pop_desc_4">Εξετάστε τη μείωση έντονων δραστηριοτήτων σε εξωτερικούς χώρους, εάν παρουσιάσετε συμπτώματα όπως πονεμένα μάτια, βήχα ή πονόλαιμο</string>
+    <string name="aqi_eu_general_pop_desc_5">Εξετάστε τη μείωση έντονων δραστηριοτήτων σε εξωτερικούς χώρους, εάν παρουσιάσετε συμπτώματα όπως πονεμένα μάτια, βήχα ή πονόλαιμο</string>
+    <string name="aqi_eu_general_pop_desc_6">Μειώστε τις φυσικές δραστηριότητες σε εξωτερικούς χώρους</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">Η ποιότητα του αέρα είναι καλή. Απολαύστε τις συνηθισμένες υπαίθριες δραστηριότητές σας</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Απολαύστε τις συνηθισμένες υπαίθριες δραστηριότητές σας</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Εξετάστε τη μείωση έντονων υπαίθριων δραστηριοτήτων, εάν παρουσιάσετε συμπτώματα</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Εξετάστε τη μείωση φυσικών δραστηριοτήτων, ειδικά σε εξωτερικούς χώρους, εάν παρουσιάσετε συμπτώματα</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Μειώστε τις φυσικές δραστηριότητες, ειδικά σε εξωτερικούς χώρους, εάν παρουσιάσετε συμπτώματα</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Αποφύγετε τις φυσικές δραστηριότητες σε εξωτερικούς χώρους</string>
+
+    <string name="aqi_index">Δείκτης ποιότητας αέρα</string>
+    <string name="aqi_general_population">Γενικός πληθυσμός</string>
+    <string name="aqi_sensitive_population">Ευαίσθητοι πληθυσμοί</string>
+    <string name="aqi_based_on_eu_calc">Κλιμακωμένο με τον Ευρωπαϊκό Δείκτη Ποιότητας Αέρα, κάντε κλικ για περισσότερες πληροφορίες</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Διοξείδιο του αζώτου</string>
+    <string name="aqi_no2_link">https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%BF%CE%BE%CE%B5%CE%AF%CE%B4%CE%B9%CE%BF_%CF%84%CE%BF%CF%85_%CE%B1%CE%B6%CF%8E%CF%84%CE%BF%CF%85</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Όζον</string>
+    <string name="aqi_o3_link">https://el.wikipedia.org/wiki/%CE%8C%CE%B6%CE%BF%CE%BD</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Διοξείδιο του θείου</string>
+    <string name="aqi_so2_link">https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%BF%CE%BE%CE%B5%CE%AF%CE%B4%CE%B9%CE%BF_%CF%84%CE%BF%CF%85_%CE%B8%CE%B5%CE%AF%CE%BF%CF%85</string>
+    <string name="aqi_pm25">Συγκέντρωση PM2.5</string>
+    <string name="aqi_pm25_desc">Λεπτά σωματίδια</string>
+    <string name="aqi_pm25_link">https://el.wikipedia.org/wiki/%CE%91%CE%B9%CF%89%CF%81%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%B1_%CF%83%CF%89%CE%BC%CE%B1%CF%84%CE%AF%CE%B4%CE%B9%CE%B1</string>
+    <string name="aqi_pm10">Συγκέντρωση PM10</string>
+    <string name="aqi_pm10_desc">Χονδρά σωματίδια</string>
+    <string name="aqi_pm10_link">https://el.wikipedia.org/wiki/%CE%91%CE%B9%CF%89%CF%81%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%B1_%CF%83%CF%89%CE%BC%CE%B1%CF%84%CE%AF%CE%B4%CE%B9%CE%B1</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Αναμενόμενες αλλαγές καιρού: %1$s</string>
+    <string name="widget_last_updated">Τελευταία ενημέρωση %1$s</string>
+    <string name="widget_last_recomposition">Τελευταία επανασχεδίαση %1$s</string>
+
+    <string name="local_time">Τοπική ώρα: %1$s</string>
+
+    <string name="wind">Άνεμος</string>
+    <string name="humidity">Υγρασία</string>
+    <string name="pressure">Πίεση</string>
+    <string name="wind_value">Ταχύτητα ανέμου: %1$.1f %2$s</string>
+    <string name="humidity_value">Υγρασία: %1$d%%</string>
+    <string name="pressure_value">Πίεση: %1$d</string>
+    <string name="precipitation_probability_value">Πιθανότητα βροχόπτωσης: %1$d%%</string>
+    <string name="precipitation_amount_value">Ποσότητα βροχόπτωσης: %1$dχιλ</string>
+
+    <string name="sunrise">Ανατολή</string>
+
+    <string name="morning_value">Πρωί: %1$.0f%2$s</string>
+    <string name="day_value">Ημέρα: %1$.0f%2$s</string>
+    <string name="evening_value">Βράδυ: %1$.0f%2$s</string>
+    <string name="night_value">Νύχτα: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Ημερήσιο μέγιστο: %1$.0f%2$s</string>
+    <string name="daily_min_value">Ημερήσιο ελάχιστο: %1$.0f%2$s</string>
+    <string name="feels_max_value">Αίσθηση μέγιστο: %1$.0f%2$s</string>
+    <string name="feels_min_value">Αίσθηση ελάχιστο: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Ανατολή: %1$s</string>
+    <string name="sunset_value">Δύση: %1$s</string>
+
+    <string name="hourly">Ανά ώρα</string>
+    <string name="daily">Ημερήσια</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Καλώς ήρθατε</string>
+    <string name="search_city">Αναζήτηση τοποθεσίας με το όνομά της</string>
+    <string name="turn_on_geolocation">Ενεργοποίηση γεωεντοπισμού</string>
+    <string name="welcome_desc">Καλώς ήρθατε στην εφαρμογή Serg Weather\n\nΈχουμε δύο διαφορετικές επιλογές για τη λήψη δεδομένων καιρού
+        \n\nΗ πρώτη είναι να εισαγάγετε το όνομα της τοποθεσίας που σας ενδιαφέρει.
+        \n\nΗ δεύτερη είναι να αφήσετε την εφαρμογή να ελέγξει τη γεωθέση της συσκευής σας. Μπορεί να είναι πιο ακριβής από την προηγούμενη
+    </string>
+    <string name="welc_app">Καλώς ήρθατε στην εφαρμογή Serg Weather\n\nΈχουμε δύο διαφορετικές επιλογές για τη λήψη δεδομένων καιρού\n\n</string>
+    <string name="welc_f">μία είναι να εισαγάγετε το όνομα της τοποθεσίας που σας ενδιαφέρει.\n\n</string>
+    <string name="welc_s">είναι να αφήσετε την εφαρμογή να ελέγξει τη γεωθέση της συσκευής σας. Μπορεί να είναι πιο ακριβής από την προηγούμενη</string>
+    <string name="first">Πρώτη </string>
+    <string name="second">Δεύτερη </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Εικονίδιο καιρού</string>
+    <string name="accessibility_desc_search_icon">Αναζήτηση</string>
+    <string name="accessibility_desc_settings_icon">Ρυθμίσεις</string>
+    <string name="accessibility_desc_thermometer_icon">Θερμόμετρο</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Προσθήκη στα αγαπημένα</string>
+    <string name="accessibility_desc_delete_favourite_icon">Διαγραφή αγαπημένου</string>
+    <string name="accessibility_desc_clear_field_icon">Εκκαθάριση πεδίου</string>
+    <string name="accessibility_desc_position_icon">Θέση</string>
+    <string name="accessibility_desc_info_icon">Πληροφορίες</string>
+    <string name="accessibility_desc_description_icon">Εικονίδιο περιγραφής</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Επιλογή γλώσσας</string>
+    <string name="language_system">Προεπιλογή συστήματος</string>
+</resources>

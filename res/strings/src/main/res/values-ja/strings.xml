@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    Common-->
+    <string name="no_connection">インターネット接続なし</string>
+    <string name="not_able_to_fetch">サーバーからデータを取得できません\n 後でもう一度お試しください</string>
+    <string name="exception_details">エラーの詳細 %1$s</string>
+    <string name="now">今</string>
+    <string name="refresh">更新</string>
+
+    <string name="connection_restored">接続が復元されました!</string>
+    <string name="no_network_connection">ネットワーク接続がありません!</string>
+
+    <string name="last_updated_value">最終更新: %1$s</string>
+
+    <string name="today_value">今日 %1$s</string>
+    <string name="yesterday_value">昨日 %1$s</string>
+
+    <string name="enter_city_name">都市または場所の名前を入力</string>
+    <string name="eg_city_name">例: ロンドン</string>
+
+    <string name="weather_in">天気</string>
+
+    <string name="no_weather_data_available">天気データがありません</string>
+    <string name="please_allow_us_to_get_location_access">位置情報へのアクセスを許可してください</string>
+    <string name="click_here_to_change_it_in_settings">ここをクリックして設定で変更</string>
+    <string name="or_find_city_manually">または手動で都市を検索</string>
+
+    <string name="how_often_update_weather_data">天気データの更新頻度は？</string>
+    <string name="weather_will_be_updated_every_value">天気は %1$d 時間ごとに更新されます</string>
+
+    <string name="look_for_the_place">場所を検索</string>
+    <string name="favourite_places">お気に入りの場所</string>
+    <string name="are_you_looking_for_one_of_this">これらのいずれかをお探しですか？</string>
+
+    <string name="error_we_cant_show_you_a_weather">天気を表示できません</string>
+    <string name="error_check_connection_or_try_again_later">インターネット接続を確認するか、後でもう一度お試しください</string>
+    <string name="error_no_results_found">結果が見つかりません</string>
+
+    <string name="starts_at">開始時刻</string>
+    <string name="end_at">終了時刻</string>
+
+    <string name="feels_like">体感温度: %1$s</string>
+    <string name="precipitation_probability">降水確率: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">設定</string>
+    <string name="use_dark_mode">ダークモードを使用</string>
+    <string name="app_language">アプリの言語</string>
+    <string name="choose_app_language">アプリのインターフェイスの言語を選択</string>
+    <string name="app_can_send_you_notifications">アプリが通知を送信できるようになりました</string>
+    <string name="app_can_not_send_you_notifications">アプリが通知を送信できなくなりました</string>
+    <string name="tap_to_turn_it_on">タップしてオフにする</string>
+    <string name="tap_to_turn_it_off">タップしてオンにする</string>
+    <string name="update_weather_in_background">バックグラウンドで天気を更新</string>
+    <string name="allow_get_updates_consumes_traffic">アプリがバックグラウンドで天気データを取得できるようにします。ネットワークトラフィックを消費します</string>
+    <string name="location_is_on">アプリは現在デバイスの位置情報にアクセスできます</string>
+    <string name="location_is_off">アプリは現在デバイスの位置情報にアクセスできません</string>
+    <string name="fetch_weather_every_morning">毎朝天気を取得</string>
+    <string name="show_notifications_when_updated">更新を受信したときに天気通知を表示</string>
+    <string name="show_widget_settings">ウィジェット設定を表示</string>
+    <string name="settings_current_app_version">アプリバージョン: %1$s</string>
+    <string name="show_alerts">天気警報</string>
+    <string name="show_alerts_desc">メイン画面に異常気象警報を表示</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">ウィジェット設定</string>
+    <string name="widget_settings_color">ウィジェットの色</string>
+    <string name="pick_color">色を選択</string>
+    <string name="enter_color_code">カラーコードを入力</string>
+    <string name="color_code_format">XXXXX形式</string>
+    <string name="widget_settings_preview">ウィジェットプレビュー</string>
+    <string name="widget_settings_big_font_size">ウィジェットメインテキストサイズ</string>
+    <string name="widget_settings_small_font_size">ウィジェット追加情報テキストサイズ</string>
+    <string name="widget_settings_system_data_label">システムデータを表示</string>
+    <string name="widget_settings_system_data_desc">このオプションは、天気データが取得され、ウィジェットが更新された最後の時刻を表示します。\nこれは、ウィジェットが正しく動作しているかどうかを理解するのに役立ちます</string>
+    <string name="widget_settings_weather_changes_label">天気変化警告を表示</string>
+    <string name="widget_settings_weather_changes_desc">次の1時間以内の雨、雪、または雷雨について警告します</string>
+    <string name="widget_settings_bottom_padding">行間のスペース</string>
+    <string name="widget_settings_icon_size">天気アイコンサイズ</string>
+    <string name="widget_settings_bad_weather_example">大雨</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">測定単位</string>
+
+    <string name="units_metric_title">メートル法</string>
+    <string name="units_imperial_title">ヤードポンド法</string>
+    <string name="units_kelvin_title">ケルビン</string>
+
+    <string name="units_metric_description">温度は摂氏、風速はメートル/秒</string>
+    <string name="units_imperial_description">温度は華氏、風速はマイル/時</string>
+    <string name="units_kelvin_description">温度はケルビン、風速はメートル/秒</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">UV指数: %1$s</string>
+    <string name="ultraviolet_index">紫外線指数</string>
+    <string name="uvi_low">低い</string>
+    <string name="uvi_moderate">中程度</string>
+    <string name="uvi_high">高い</string>
+    <string name="uvi_very_high">非常に高い</string>
+    <string name="uvi_extreme">極めて高い</string>
+
+    <string name="uiv_low_description">平均的な人にとって太陽の紫外線からの危険は低い</string>
+    <string name="uiv_moderate_description">保護されていない太陽への露出による中程度のリスク</string>
+    <string name="uiv_high_description">保護されていない太陽への露出による高いリスク。皮膚と目のダメージに対する保護が必要</string>
+    <string name="uiv_very_high_description">保護されていない太陽への露出による非常に高いリスク。保護されていない皮膚と目は損傷を受け、すぐに火傷する可能性があるため、追加の予防措置を講じてください</string>
+    <string name="uiv_extreme_description">保護されていない太陽への露出による極めて高いリスク。保護されていない皮膚と目は数分で火傷する可能性があるため、すべての予防措置を講じてください</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">空気質: %1$s</string>
+    <string name="aqi_good">良好</string>
+    <string name="aqi_fair">普通</string>
+    <string name="aqi_moderate">中程度</string>
+    <string name="aqi_poor">悪い</string>
+    <string name="aqi_very_poor">非常に悪い</string>
+
+    <string name="aqi_eu_index_1">良好</string>
+    <string name="aqi_eu_index_2">普通</string>
+    <string name="aqi_eu_index_3">中程度</string>
+    <string name="aqi_eu_index_4">悪い</string>
+    <string name="aqi_eu_index_5">非常に悪い</string>
+    <string name="aqi_eu_index_6">極めて悪い</string>
+    <string name="aqi_eu_index_unknown">不明</string>
+    <string name="aqi_eu_general_pop_desc_1">空気質は良好です。通常の屋外活動を楽しんでください</string>
+    <string name="aqi_eu_general_pop_desc_2">通常の屋外活動を楽しんでください</string>
+    <string name="aqi_eu_general_pop_desc_3">通常の屋外活動を楽しんでください</string>
+    <string name="aqi_eu_general_pop_desc_4">目の痛み、咳、喉の痛みなどの症状がある場合は、屋外での激しい活動を減らすことを検討してください</string>
+    <string name="aqi_eu_general_pop_desc_5">目の痛み、咳、喉の痛みなどの症状がある場合は、屋外での激しい活動を減らすことを検討してください</string>
+    <string name="aqi_eu_general_pop_desc_6">屋外での身体活動を減らしてください</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">空気質は良好です。通常の屋外活動を楽しんでください</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">通常の屋外活動を楽しんでください</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">症状がある場合は、屋外での激しい活動を減らすことを検討してください</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">症状がある場合は、特に屋外での身体活動を減らすことを検討してください</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">症状がある場合は、特に屋外での身体活動を減らしてください</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">屋外での身体活動を避けてください</string>
+
+    <string name="aqi_index">空気質指数</string>
+    <string name="aqi_general_population">一般集団</string>
+    <string name="aqi_sensitive_population">敏感な集団</string>
+    <string name="aqi_based_on_eu_calc">ヨーロッパ空気質指数でスケーリング、詳細はクリック</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">二酸化窒素</string>
+    <string name="aqi_no2_link">https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%AA%92%E7%B4%A0</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">オゾン</string>
+    <string name="aqi_o3_link">https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%BE%E3%83%B3</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">二酸化硫黄</string>
+    <string name="aqi_so2_link">https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%A1%AB%E9%BB%84</string>
+    <string name="aqi_pm25">PM2.5濃度</string>
+    <string name="aqi_pm25_desc">微小粒子物質</string>
+    <string name="aqi_pm25_link">https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA</string>
+    <string name="aqi_pm10">PM10濃度</string>
+    <string name="aqi_pm10_desc">粗粒子物質</string>
+    <string name="aqi_pm10_link">https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">予想される天気の変化: %1$s</string>
+    <string name="widget_last_updated">最終更新 %1$s</string>
+    <string name="widget_last_recomposition">最終再描画 %1$s</string>
+
+    <string name="local_time">現地時間: %1$s</string>
+
+    <string name="wind">風</string>
+    <string name="humidity">湿度</string>
+    <string name="pressure">気圧</string>
+    <string name="wind_value">風速: %1$.1f %2$s</string>
+    <string name="humidity_value">湿度: %1$d%%</string>
+    <string name="pressure_value">気圧: %1$d</string>
+    <string name="precipitation_probability_value">降水確率: %1$d%%</string>
+    <string name="precipitation_amount_value">降水量: %1$dmm</string>
+
+    <string name="sunrise">日の出</string>
+
+    <string name="morning_value">朝: %1$.0f%2$s</string>
+    <string name="day_value">昼: %1$.0f%2$s</string>
+    <string name="evening_value">夕方: %1$.0f%2$s</string>
+    <string name="night_value">夜: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">日中最高: %1$.0f%2$s</string>
+    <string name="daily_min_value">日中最低: %1$.0f%2$s</string>
+    <string name="feels_max_value">体感最高: %1$.0f%2$s</string>
+    <string name="feels_min_value">体感最低: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">日の出: %1$s</string>
+    <string name="sunset_value">日の入り: %1$s</string>
+
+    <string name="hourly">1時間ごと</string>
+    <string name="daily">毎日</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">ようこそ</string>
+    <string name="search_city">名前で場所を検索</string>
+    <string name="turn_on_geolocation">位置情報をオンにする</string>
+    <string name="welcome_desc">Serg天気アプリへようこそ\n\n天気データを取得する2つの異なるオプションがあります
+        \n\n1つ目は、興味のある場所の名前を入力することです。
+        \n\n2つ目は、アプリにデバイスの位置情報を確認させることです。これは前者よりも正確な場合があります
+    </string>
+    <string name="welc_app">Serg天気アプリへようこそ\n\n天気データを取得する2つの異なるオプションがあります\n\n</string>
+    <string name="welc_f">1つは、興味のある場所の名前を入力することです。\n\n</string>
+    <string name="welc_s">もう1つは、アプリにデバイスの位置情報を確認させることです。これは前者よりも正確な場合があります</string>
+    <string name="first">1つ目 </string>
+    <string name="second">2つ目 </string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">天気アイコン</string>
+    <string name="accessibility_desc_search_icon">検索</string>
+    <string name="accessibility_desc_settings_icon">設定</string>
+    <string name="accessibility_desc_thermometer_icon">温度計</string>
+    <string name="accessibility_desc_add_to_favourite_icon">お気に入りに追加</string>
+    <string name="accessibility_desc_delete_favourite_icon">お気に入りを削除</string>
+    <string name="accessibility_desc_clear_field_icon">フィールドをクリア</string>
+    <string name="accessibility_desc_position_icon">位置</string>
+    <string name="accessibility_desc_info_icon">情報</string>
+    <string name="accessibility_desc_description_icon">説明アイコン</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">言語選択</string>
+    <string name="language_system">システムのデフォルト</string>
+</resources>

@@ -16,7 +16,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.SliderState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -47,13 +50,18 @@ fun SliderWithButtons(
                 }
                 .padding(8.dp))
 
+        val sliderState = remember(valueRange) {
+            SliderState(value, 0, valueRange)
+        }
+        SideEffect { sliderState.value = value }
+
         Slider(
-            value = value,
+            state = sliderState,
             onValueChange = {
+                sliderState.value = it
                 onValueChange(it)
             },
             colors = SliderDefaults.colors().copy(disabledActiveTickColor = Color.Cyan),
-            valueRange = valueRange,
             modifier = Modifier.weight(1f),
             thumb = {
                 Box(
@@ -62,9 +70,9 @@ fun SliderWithButtons(
                         .background(MaterialTheme.colorScheme.primary, CircleShape)
                 )
             },
-            track = { sliderState ->
+            track = { state ->
                 SliderDefaults.Track(
-                    sliderState = sliderState,
+                    sliderState = state,
                     thumbTrackGapSize = 2.dp,
                     drawStopIndicator = null
                 )

@@ -32,6 +32,7 @@ class MainActivity : ComponentActivity() {
     }
 
     private fun startMainScreen() {
+
         val isDarkTheme = mutableStateOf(true)
         lifecycleScope.launch {
             viewModel.isDarkThemeEnabled.collectLatest {
@@ -53,5 +54,3 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
-

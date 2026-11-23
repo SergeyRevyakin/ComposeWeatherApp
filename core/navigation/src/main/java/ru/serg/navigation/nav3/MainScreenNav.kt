@@ -18,3 +18,6 @@ data class CityWeatherScreenNav(val cityItem: CityItem) : NavKey
 
 @Serializable
 data object WidgetSettingsScreenNav : NavKey
+
+@Serializable
+data object LanguageSelectionScreenNav : NavKey

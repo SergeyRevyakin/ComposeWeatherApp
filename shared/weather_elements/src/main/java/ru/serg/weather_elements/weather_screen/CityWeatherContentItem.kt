@@ -18,7 +18,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -38,6 +38,7 @@ import kotlinx.datetime.offsetAt
 import ru.serg.designsystem.simple_items.DailyWeatherItem
 import ru.serg.designsystem.theme.headerModifier
 import ru.serg.designsystem.theme.headerStyle
+import ru.serg.model.AirQuality
 import ru.serg.model.DailyWeather
 import ru.serg.model.HourlyWeather
 import ru.serg.model.WeatherItem
@@ -54,16 +55,15 @@ import ru.serg.weather_elements.elements.LocalTimeItem
 import ru.serg.weather_elements.elements.SunriseSunsetItem
 import ru.serg.weather_elements.elements.TodayWeatherCardItem
 import kotlin.time.Clock
-import kotlin.time.ExperimentalTime
 import kotlin.time.Instant
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalTime::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CityWeatherContentItem(
     weatherItem: WeatherItem,
     modifier: Modifier = Modifier,
-    viewModel: CityWeatherContentItemViewModel = hiltViewModel()
 ) {
+    val viewModel: CityWeatherContentItemViewModel = hiltViewModel()
     val hourlyWeatherListState = rememberLazyListState()
 
     val city = weatherItem.cityItem.name
@@ -96,6 +96,14 @@ fun CityWeatherContentItem(
         mutableStateOf(null)
     }
 
+    var selectedUviValue: Double? by remember {
+        mutableStateOf(null)
+    }
+
+    var selectedAirQuality: AirQuality? by remember {
+        mutableStateOf(null)
+    }
+
     val now: Instant = Clock.System.now()
 
     val offset by remember {
@@ -104,7 +112,10 @@ fun CityWeatherContentItem(
 
     val hasTheSameTimeAsDevice = offset == weatherItem.cityItem.secondsOffset.toInt()
 
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
 
     Column(
         modifier = modifier
@@ -140,9 +151,11 @@ fun CityWeatherContentItem(
             units = screenState.units,
             lastUpdatedTime = weatherItem.cityItem.lastTimeUpdated,
             showUviInfo = {
+                selectedUviValue = weatherItem.hourlyWeatherList.first().uvi
                 showUviDetailsBottomSheet = true
             },
             showAqiInfo = {
+                selectedAirQuality = weatherItem.hourlyWeatherList.first().airQuality
                 showAqiDetailsBottomSheet = true
             }
         )
@@ -233,21 +246,23 @@ fun CityWeatherContentItem(
         ) {
             val scope = rememberCoroutineScope()
 
-            hourlyWeather?.let {
+            hourlyWeather?.let { hourly ->
 
                 HourlyWeatherBottomSheet(
-                    hourlyWeather = it,
+                    hourlyWeather = hourly,
                     units = screenState.units,
                     modifier = Modifier,
                     offsetSeconds = weatherItem.cityItem.secondsOffset,
                     showUvi = {
                         scope.launch {
+                            selectedUviValue = hourly.uvi
                             showHourlyWeatherBottomSheet = false
                             showUviDetailsBottomSheet = true
                         }
                     },
                     showAqi = {
                         scope.launch {
+                            selectedAirQuality = hourly.airQuality
                             showHourlyWeatherBottomSheet = false
                             showAqiDetailsBottomSheet = true
                         }
@@ -263,7 +278,7 @@ fun CityWeatherContentItem(
             sheetState = sheetState
         ) {
             UviBottomSheet(
-                value = weatherItem.hourlyWeatherList.first().uvi
+                value = selectedUviValue ?: weatherItem.hourlyWeatherList.first().uvi
             )
         }
     }
@@ -274,7 +289,7 @@ fun CityWeatherContentItem(
             sheetState = sheetState
         ) {
             AirQualityBottomSheet(
-                weatherItem.hourlyWeatherList.first().airQuality
+                selectedAirQuality ?: weatherItem.hourlyWeatherList.first().airQuality
             )
         }
     }

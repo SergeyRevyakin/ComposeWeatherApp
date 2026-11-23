@@ -30,6 +30,7 @@
             <option value="$PROJECT_DIR$/feature" />
             <option value="$PROJECT_DIR$/feature/choose_city_feature" />
             <option value="$PROJECT_DIR$/feature/city_weather" />
+            <option value="$PROJECT_DIR$/feature/language_selection" />
             <option value="$PROJECT_DIR$/feature/main_pager" />
             <option value="$PROJECT_DIR$/feature/settings_feature" />
             <option value="$PROJECT_DIR$/feature/widget_settings_feature" />

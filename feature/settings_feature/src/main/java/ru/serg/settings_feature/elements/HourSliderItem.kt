@@ -7,13 +7,14 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.MutableState
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
@@ -32,7 +33,6 @@ import ru.serg.designsystem.theme.PreviewDarkTheme
 import ru.serg.strings.R.string
 import kotlin.math.roundToInt
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HourSliderItem(
     hours: List<Int> = listOf(1, 2, 4, 6, 8, 12, 24),
@@ -56,21 +56,29 @@ fun HourSliderItem(
         val primaryColor = MaterialTheme.colorScheme.primary
 
         Box(contentAlignment = Alignment.Center) {
+            val sliderState = remember(hours.size) {
+                SliderState(
+                    stateValue.value,
+                    hours.size.minus(2),
+                    0f..hours.size.minus(1).toFloat()
+                )
+            }
+            SideEffect { sliderState.value = stateValue.value }
+
             Slider(
-                value = stateValue.value,
+                state = sliderState,
                 onValueChange = {
                     val newRoundedValue = it.roundToInt()
                     if (newRoundedValue != previousValue) {
                         haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                         previousValue = newRoundedValue
                     }
+                    sliderState.value = it
                     stateValue.value = it
                 },
                 onValueChangeFinished = {
                     onValueChanged.invoke(stateValue.value.toInt())
                 },
-                valueRange = 0f..hours.size.minus(1).toFloat(),
-                steps = hours.size.minus(2),
                 thumb = {
                     Box(
                         modifier = Modifier
@@ -78,9 +86,9 @@ fun HourSliderItem(
                             .background(primaryColor, CircleShape)
                     )
                 },
-                track = { sliderState ->
+                track = { state ->
                     SliderDefaults.Track(
-                        sliderState = sliderState,
+                        sliderState = state,
                         thumbTrackGapSize = 2.dp
                     )
                 }

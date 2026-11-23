@@ -8,8 +8,14 @@ import androidx.hilt.work.HiltWorkerFactory
 import androidx.work.Configuration
 import dagger.hilt.android.HiltAndroidApp
 import dev.shreyaspatil.permissionFlow.PermissionFlow
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import ru.serg.composeweatherapp.utils.Constants
+import ru.serg.datastore.DataStoreDataSource
+import ru.serg.work.WorkerManager
 import javax.inject.Inject
 
 @HiltAndroidApp
@@ -18,10 +24,30 @@ class ComposeWeatherApp : Application(), Configuration.Provider {
     @Inject
     lateinit var workerFactory: HiltWorkerFactory
 
+    @Inject
+    lateinit var workerManager: WorkerManager
+
+    @Inject
+    lateinit var dataStoreDataSource: DataStoreDataSource
+
+    private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
     override fun onCreate() {
         super.onCreate()
         createNotificationChannel()
         PermissionFlow.init(this, Dispatchers.Default)
+        restoreWeatherWorkerIfBroken()
+    }
+
+    // Recovers a periodic worker that died (e.g. failed under the old implementation).
+    private fun restoreWeatherWorkerIfBroken() {
+        appScope.launch {
+            runCatching {
+                if (workerManager.isWorkerBroken()) {
+                    workerManager.setWeatherWorker(dataStoreDataSource.fetchFrequencyInHours.first())
+                }
+            }.onFailure { Log.e("ComposeWeatherApp", "Worker restore failed", it) }
+        }
     }
 
     private fun createNotificationChannel() {

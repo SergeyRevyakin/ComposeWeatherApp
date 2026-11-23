@@ -1,0 +1,233 @@
+<resources>
+    <!--    Common-->
+    <string name="app_name" translatable="false">Serg Weather</string>
+    <string name="no_connection">Geen internetverbinding</string>
+    <string name="not_able_to_fetch">Kan geen gegevens ophalen van de server\n Probeer het later opnieuw</string>
+    <string name="exception_details">Foutdetails %1$s</string>
+    <string name="now">nu</string>
+    <string name="refresh">Vernieuwen</string>
+
+    <string name="connection_restored">Verbinding hersteld!</string>
+    <string name="no_network_connection">Geen netwerkverbinding!</string>
+
+    <string name="last_updated_value">Laatst bijgewerkt: %1$s</string>
+
+    <string name="today_value">Vandaag %1$s</string>
+    <string name="yesterday_value">Gisteren %1$s</string>
+
+    <string name="enter_city_name">Voer stad- of plaatsnaam in</string>
+    <string name="eg_city_name">bijv. Londen</string>
+
+    <string name="weather_in">Weer in</string>
+
+    <string name="no_weather_data_available">Geen weergegevens beschikbaar</string>
+    <string name="please_allow_us_to_get_location_access">Geef ons toegang tot de locatie</string>
+    <string name="click_here_to_change_it_in_settings">Klik hier om dit te wijzigen in de instellingen</string>
+    <string name="or_find_city_manually">Of zoek handmatig een stad</string>
+
+    <string name="how_often_update_weather_data">Hoe vaak weergegevens bijwerken?</string>
+    <string name="weather_will_be_updated_every_value">Het weer wordt elke %1$d uur bijgewerkt</string>
+
+    <string name="look_for_the_place">Zoek de plaats</string>
+    <string name="favourite_places">Favoriete plaatsen</string>
+    <string name="are_you_looking_for_one_of_this">Zoekt u een van deze?</string>
+
+    <string name="error_we_cant_show_you_a_weather">We kunnen u het weer niet tonen</string>
+    <string name="error_check_connection_or_try_again_later">Controleer de internetverbinding of probeer het later opnieuw</string>
+    <string name="error_no_results_found">Geen resultaten gevonden</string>
+
+    <string name="starts_at">Begint om</string>
+    <string name="end_at">Eindigt om</string>
+
+    <string name="feels_like">Voelt als: %1$s</string>
+    <string name="precipitation_probability">Kans op neerslag: %1$d%%</string>
+
+    <!--    Settings Screen-->
+    <string name="settings">Instellingen</string>
+    <string name="use_dark_mode">Gebruik donkere modus</string>
+    <string name="app_language">App-taal</string>
+    <string name="choose_app_language">Kies de taal voor de app-interface</string>
+    <string name="app_can_send_you_notifications">De app kan u nu meldingen sturen</string>
+    <string name="app_can_not_send_you_notifications">De app kan u nu geen meldingen sturen</string>
+    <string name="tap_to_turn_it_on">Tik als u het wilt uitschakelen</string>
+    <string name="tap_to_turn_it_off">Tik als u het wilt inschakelen</string>
+    <string name="update_weather_in_background">Weer op de achtergrond bijwerken</string>
+    <string name="allow_get_updates_consumes_traffic">Sta kaart toe weergegevens op de achtergrond op te halen. Dit zal wat netwerkverkeer verbruiken</string>
+    <string name="location_is_on">De applicatie heeft momenteel toegang tot de locatie van uw apparaat</string>
+    <string name="location_is_off">De applicatie heeft momenteel geen toegang tot de locatie van uw apparaat</string>
+    <string name="fetch_weather_every_morning">Haal elke ochtend het weer op</string>
+    <string name="show_notifications_when_updated">Toon weermeldingen bij het ontvangen van updates</string>
+    <string name="show_widget_settings">Toon widget-instellingen</string>
+    <string name="settings_current_app_version">App-versie: %1$s</string>
+    <string name="show_alerts">Weerwaarschuwingen</string>
+    <string name="show_alerts_desc">Toon extreme weerwaarschuwingen op het hoofdscherm</string>
+
+    <!--    Widget Settings Screen-->
+    <string name="widget_settings">Widget-instellingen</string>
+    <string name="widget_settings_color">Widget-kleur</string>
+    <string name="pick_color">Kies kleur</string>
+    <string name="enter_color_code">Voer kleurcode in</string>
+    <string name="color_code_format">In XXXXX formaat</string>
+    <string name="widget_settings_preview">Widget-voorbeeld</string>
+    <string name="widget_settings_big_font_size">Widget hoofdtekstgrootte</string>
+    <string name="widget_settings_small_font_size">Widget aanvullende info-tekstgrootte</string>
+    <string name="widget_settings_system_data_label">Toon systeemgegevens</string>
+    <string name="widget_settings_system_data_desc">Deze optie toont de laatste keer dat weergegevens zijn opgehaald en de widget is bijgewerkt.\nHet kan helpen begrijpen of de widget correct werkt of niet</string>
+    <string name="widget_settings_weather_changes_label">Toon weersveranderingswaarschuwingen</string>
+    <string name="widget_settings_weather_changes_desc">Waarschuw u voor regen, sneeuw of onweer in het komende uur</string>
+    <string name="widget_settings_bottom_padding">Afstand tussen regels</string>
+    <string name="widget_settings_icon_size">Weerpictogramgrootte</string>
+    <string name="widget_settings_bad_weather_example">Zware regen</string>
+
+    <!--    Measurement units-->
+    <string name="measurement_units">Meeteenheden</string>
+
+    <string name="units_metric_title">Metrisch</string>
+    <string name="units_imperial_title">Imperiaal</string>
+    <string name="units_kelvin_title">Kelvin</string>
+
+    <string name="units_metric_description">Temperatuur in Celsius, windsnelheid in meter/seconde</string>
+    <string name="units_imperial_description">Temperatuur in Fahrenheit en windsnelheid in mijl/uur</string>
+    <string name="units_kelvin_description">Temperatuur in Kelvin en windsnelheid in meter/seconde</string>
+
+    <string name="units_metric_degrees" translatable="false">℃</string>
+    <string name="units_imperial_degrees" translatable="false">℉</string>
+    <string name="units_kelvin_degrees" translatable="false">K</string>
+
+    <string name="units_metric_wind_speed">m/s</string>
+    <string name="units_imperial_wind_speed">mph</string>
+    <string name="units_kelvin_wind_speed">m/s</string>
+
+    <!--    Uvi strings-->
+    <string name="uv_index_value">UV-index: %1$s</string>
+    <string name="ultraviolet_index">Ultraviolette index</string>
+    <string name="uvi_low">Laag</string>
+    <string name="uvi_moderate">Matig</string>
+    <string name="uvi_high">Hoog</string>
+    <string name="uvi_very_high">Zeer hoog</string>
+    <string name="uvi_extreme">Extreem</string>
+
+    <string name="uiv_low_description">Laag gevaar van de UV-stralen van de zon voor de gemiddelde persoon</string>
+    <string name="uiv_moderate_description">Matig risico op schade door onbeschermde blootstelling aan de zon</string>
+    <string name="uiv_high_description">Hoog risico op schade door onbeschermde blootstelling aan de zon. Bescherming tegen huid- en oogschade is nodig</string>
+    <string name="uiv_very_high_description">Zeer hoog risico op schade door onbeschermde blootstelling aan de zon. Neem extra voorzorgsmaatregelen omdat onbeschermde huid en ogen beschadigd raken en snel kunnen verbranden</string>
+    <string name="uiv_extreme_description">Extreem risico op schade door onbeschermde blootstelling aan de zon. Neem alle voorzorgsmaatregelen omdat onbeschermde huid en ogen binnen enkele minuten kunnen verbranden</string>
+
+    <!--    Air Quality strings-->
+    <string name="aqi_value">Luchtkwaliteit: %1$s</string>
+    <string name="aqi_good">Goed</string>
+    <string name="aqi_fair">Redelijk</string>
+    <string name="aqi_moderate">Matig</string>
+    <string name="aqi_poor">Slecht</string>
+    <string name="aqi_very_poor">Zeer slecht</string>
+
+    <string name="aqi_eu_index_1">Goed</string>
+    <string name="aqi_eu_index_2">Redelijk</string>
+    <string name="aqi_eu_index_3">Matig</string>
+    <string name="aqi_eu_index_4">Slecht</string>
+    <string name="aqi_eu_index_5">Zeer slecht</string>
+    <string name="aqi_eu_index_6">Extreem slecht</string>
+    <string name="aqi_eu_index_unknown">Onbekend</string>
+    <string name="aqi_eu_general_pop_desc_1">De luchtkwaliteit is goed. Geniet van uw gebruikelijke buitenactiviteiten</string>
+    <string name="aqi_eu_general_pop_desc_2">Geniet van uw gebruikelijke buitenactiviteiten</string>
+    <string name="aqi_eu_general_pop_desc_3">Geniet van uw gebruikelijke buitenactiviteiten</string>
+    <string name="aqi_eu_general_pop_desc_4">Overweeg om intense activiteiten buitenshuis te verminderen, als u symptomen zoals pijnlijke ogen, hoest of keelpijn ervaart</string>
+    <string name="aqi_eu_general_pop_desc_5">Overweeg om intense activiteiten buitenshuis te verminderen, als u symptomen zoals pijnlijke ogen, hoest of keelpijn ervaart	</string>
+    <string name="aqi_eu_general_pop_desc_6">Verminder fysieke activiteiten buitenshuis.	</string>
+    <string name="aqi_eu_sensitive_pop_desc_1">De luchtkwaliteit is goed. Geniet van uw gebruikelijke buitenactiviteiten</string>
+    <string name="aqi_eu_sensitive_pop_desc_2">Geniet van uw gebruikelijke buitenactiviteiten</string>
+    <string name="aqi_eu_sensitive_pop_desc_3">Overweeg om intense buitenactiviteiten te verminderen, als u symptomen ervaart</string>
+    <string name="aqi_eu_sensitive_pop_desc_4">Overweeg om fysieke activiteiten te verminderen, vooral buitenshuis, vooral als u symptomen ervaart</string>
+    <string name="aqi_eu_sensitive_pop_desc_5">Verminder fysieke activiteiten, vooral buitenshuis, vooral als u symptomen ervaart</string>
+    <string name="aqi_eu_sensitive_pop_desc_6">Vermijd fysieke activiteiten buitenshuis</string>
+
+    <string name="aqi_index">Luchtkwaliteitsindex</string>
+    <string name="aqi_general_population">Algemene bevolking</string>
+    <string name="aqi_sensitive_population">Gevoelige bevolkingsgroepen</string>
+    <string name="aqi_based_on_eu_calc">Geschaald met Europese luchtkwaliteitsindex, klik voor meer info</string>
+    <string name="aqi_eu_link" translatable="false">https://airindex.eea.europa.eu/AQI/index.html#</string>
+
+    <string name="aqi_no2">NO2</string>
+    <string name="aqi_no2_desc">Stikstofdioxide</string>
+    <string name="aqi_no2_link">https://en.wikipedia.org/wiki/Nitrogen_dioxide</string>
+    <string name="aqi_o3">O3</string>
+    <string name="aqi_o3_desc">Ozon</string>
+    <string name="aqi_o3_link">https://en.wikipedia.org/wiki/Ozone</string>
+    <string name="aqi_so2">SO2</string>
+    <string name="aqi_so2_desc">Zwaveldioxide</string>
+    <string name="aqi_so2_link">https://en.wikipedia.org/wiki/Sulfur_dioxide</string>
+    <string name="aqi_pm25">Concentratie PM2.5</string>
+    <string name="aqi_pm25_desc">Fijnstof</string>
+    <string name="aqi_pm25_link">https://en.wikipedia.org/wiki/Particulates</string>
+    <string name="aqi_pm10">Concentratie PM10</string>
+    <string name="aqi_pm10_desc">Grof stof</string>
+    <string name="aqi_pm10_link">https://en.wikipedia.org/wiki/Particulates#Size,_shape,_and_solubility_matter</string>
+
+    <!--    Widget strings-->
+    <string name="widget_weather_changes_expected">Weersveranderingen verwacht: %1$s</string>
+    <string name="widget_last_updated">Laatst bijgewerkt %1$s</string>
+    <string name="widget_last_recomposition">Laatst opnieuw getekend %1$s</string>
+
+    <string name="local_time">Lokale tijd: %1$s</string>
+
+    <string name="wind">Wind</string>
+    <string name="humidity">Vochtigheid</string>
+    <string name="pressure">Druk</string>
+    <string name="wind_value">Windsnelheid: %1$.1f %2$s</string>
+    <string name="humidity_value">Vochtigheid: %1$d%%</string>
+    <string name="pressure_value">Druk: %1$d</string>
+    <string name="precipitation_probability_value">Kans op neerslag: %1$d%%</string>
+    <string name="precipitation_amount_value">Neerslaghoeveelheid: %1$dmm</string>
+
+    <string name="sunrise">Zonsopkomst</string>
+
+    <string name="morning_value">Ochtend: %1$.0f%2$s</string>
+    <string name="day_value">Dag: %1$.0f%2$s</string>
+    <string name="evening_value">Avond: %1$.0f%2$s</string>
+    <string name="night_value">Nacht: %1$.0f%2$s</string>
+
+    <string name="daily_max_value">Dagelijks max: %1$.0f%2$s</string>
+    <string name="daily_min_value">Dagelijks min: %1$.0f%2$s</string>
+    <string name="feels_max_value">Voelt max: %1$.0f%2$s</string>
+    <string name="feels_min_value">Voelt min: %1$.0f%2$s</string>
+
+    <string name="sunrise_value">Zonsopkomst: %1$s</string>
+    <string name="sunset_value">Zonsondergang: %1$s</string>
+
+    <string name="hourly">Per uur</string>
+    <string name="daily">Dagelijks</string>
+
+    <!--    Welcome bottomsheet-->
+    <string name="welcome">Welkom</string>
+    <string name="search_city">Zoek plaats op naam</string>
+    <string name="turn_on_geolocation">Schakel geolocatie in</string>
+    <string name="welcome_desc_breaks" translatable="false">%2$s%3$s
+    </string>
+    <string name="welcome_desc">Welkom bij Serg Weather App\n\nWe hebben twee verschillende opties om weergegevens te verkrijgen
+        \n\nDe eerste is het invoeren van de naam van de plaats waarin u geïnteresseerd bent.
+        \n\nDe tweede is de app de geopositie van uw apparaat laten controleren. Dit kan nauwkeuriger zijn dan het vorige
+    </string>
+    <string name="welc_app">Welkom bij Serg Weather App\n\nWe hebben twee verschillende opties om weergegevens te verkrijgen\n\n</string>
+    <string name="welc_f">is het invoeren van de naam van de plaats waarin u geïnteresseerd bent.\n\n</string>
+    <string name="welc_s">is de app de geopositie van uw apparaat laten controleren. Dit kan nauwkeuriger zijn dan het vorige</string>
+    <string name="first">Eerste </string>
+    <string name="second">Tweede </string>
+
+    <string name="degree_sign" translatable="false">°</string>
+
+    <!--    Icons description-->
+    <string name="accessibility_desc_weather_icon">Weerpictogram</string>
+    <string name="accessibility_desc_search_icon">Zoeken</string>
+    <string name="accessibility_desc_settings_icon">Instellingen</string>
+    <string name="accessibility_desc_thermometer_icon">Instellingen</string>
+    <string name="accessibility_desc_add_to_favourite_icon">Toevoegen aan favorieten</string>
+    <string name="accessibility_desc_delete_favourite_icon">Favoriet verwijderen</string>
+    <string name="accessibility_desc_clear_field_icon">Veld wissen</string>
+    <string name="accessibility_desc_position_icon">Positie</string>
+    <string name="accessibility_desc_info_icon">Info</string>
+    <string name="accessibility_desc_description_icon">Beschrijvingspictogram</string>
+
+    <!--    Language Selection-->
+    <string name="language_selection">Taalselectie</string>
+    <string name="language_system">Systeemstandaard</string>
+</resources>

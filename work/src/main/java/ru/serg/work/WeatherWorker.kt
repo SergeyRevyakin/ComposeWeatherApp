@@ -14,7 +14,8 @@ import androidx.work.WorkerParameters
 import androidx.work.await
 import dagger.assisted.Assisted
 import dagger.assisted.AssistedInject
-import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.flow.first
 import ru.serg.common.NetworkResult
 import ru.serg.common.asResult
 import ru.serg.model.WeatherItem
@@ -37,6 +38,7 @@ class WeatherWorker @AssistedInject constructor(
 
         private val uniqueWorkName = WeatherWorker::class.java.simpleName
         private const val WORKER_TAG = "weather_worker_tag"
+        private const val MAX_RETRIES = 3
 
         fun setupPeriodicWork(context: Context, interval: Long) {
             Log.e(this::class.simpleName, "Worker interval $interval")
@@ -47,7 +49,6 @@ class WeatherWorker @AssistedInject constructor(
 
             val repeatingWork =
                 PeriodicWorkRequestBuilder<WeatherWorker>(interval, TimeUnit.HOURS)
-                    .setInitialDelay(interval, TimeUnit.HOURS)
                     .addTag(WORKER_TAG)
                     .setConstraints(constraints)
                     .build()
@@ -55,81 +56,87 @@ class WeatherWorker @AssistedInject constructor(
 
             WorkManager.getInstance(context).enqueueUniquePeriodicWork(
                 uniqueWorkName,
-                ExistingPeriodicWorkPolicy.CANCEL_AND_REENQUEUE,
+                ExistingPeriodicWorkPolicy.UPDATE,
                 repeatingWork
             )
             Log.e(this::class.simpleName, "Worker set")
         }
 
-        fun isWeatherWorkerSet(context: Context) =
-            WorkManager.getInstance(context).getWorkInfosByTag(WORKER_TAG).get()?.let {
-                it.isNotEmpty() && !listOf(
-                    WorkInfo.State.CANCELLED,
-                    WorkInfo.State.BLOCKED,
-                    WorkInfo.State.FAILED
-                ).contains(it.first().state)
-            } ?: false
+        /** Must be called off the main thread. True if the unique work is waiting or running. */
+        fun isWeatherWorkerSet(context: Context): Boolean =
+            WorkManager.getInstance(context).getWorkInfosForUniqueWork(uniqueWorkName).get()
+                .any { it.state == WorkInfo.State.ENQUEUED || it.state == WorkInfo.State.RUNNING }
+
+        /** True if work exists but is dead (e.g. failed with an older version of the worker). */
+        fun isWeatherWorkerBroken(context: Context): Boolean =
+            WorkManager.getInstance(context).getWorkInfosForUniqueWork(uniqueWorkName).get()
+                .let { infos ->
+                    infos.isNotEmpty() && infos.none {
+                        it.state == WorkInfo.State.ENQUEUED || it.state == WorkInfo.State.RUNNING
+                    }
+                }
 
         suspend fun cancelPeriodicWork(context: Context) {
             Log.e(this::class.simpleName, "Worker cancelled")
-            WorkManager.getInstance(context).cancelAllWorkByTag(WORKER_TAG).await()
+            WorkManager.getInstance(context).cancelUniqueWork(uniqueWorkName).await()
         }
     }
 
 
     override suspend fun doWork(): Result {
-        Log.e(this::class.simpleName, "Worker started")
+        Log.d(WORKER_TAG, "Worker started, attempt $runAttemptCount")
         return try {
-
-            fetchWeatherForNotification()
-
-            Log.e(this::class.simpleName, "Worker succeed")
-            Result.success()
-
-        } catch (e: Exception) {
-            notificationAvailabilityUseCase().collectLatest {
-                if (it) {
-                    showNotification(
-                        applicationContext,
-                        "Worker failed",
-                        e.message + getHour(System.currentTimeMillis())
-                    )
-                }
+            val isSuccess = fetchWeatherForNotification()
+            when {
+                isSuccess -> Result.success()
+                runAttemptCount < MAX_RETRIES -> Result.retry()
+                // Never return failure() for periodic work: it would end the whole chain.
+                else -> Result.success()
             }
-
-            Log.e(this::class.simpleName, "Worker failed: ${e.message}\n ${e.stackTrace}")
-            Result.failure()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.e(WORKER_TAG, "Worker failed: ${e.message}", e)
+            if (notificationAvailabilityUseCase().first()) {
+                showNotification(
+                    applicationContext,
+                    "Worker failed",
+                    e.message + getHour(System.currentTimeMillis())
+                )
+            }
+            if (runAttemptCount < MAX_RETRIES) Result.retry() else Result.success()
         }
     }
 
-    private suspend fun fetchWeatherForNotification() {
-        workerUseCase()
-            .asResult()
-            .collectLatest { networkResult ->
-                Log.e(this::class.simpleName, "Worker result $networkResult")
-                when (networkResult) {
-                    is NetworkResult.Success -> {
-                        notificationAvailabilityUseCase().collectLatest { isNotificationOn ->
-                            if (isNotificationOn) {
-                                onWeatherFetchedSuccessful(networkResult.data)
-                                networkResult.data.alertMessage?.let {
-                                    showNotification(applicationContext, "ALERT", it)
-                                }
-                            }
-                        }
-                    }
+    /** Returns true if the fetch succeeded. */
+    private suspend fun fetchWeatherForNotification(): Boolean {
+        var succeeded = false
+        var errorMessage: String? = null
+        var data: WeatherItem? = null
 
-                    is NetworkResult.Error -> {
-                        notificationAvailabilityUseCase().collectLatest { isNotificationOn ->
-                            if (isNotificationOn) {
-                                onError(networkResult.message)
-                            }
-                        }
-                    }
-
-                    is NetworkResult.Loading -> Unit
+        workerUseCase().asResult().collect { networkResult ->
+            Log.d(WORKER_TAG, "Worker result $networkResult")
+            when (networkResult) {
+                is NetworkResult.Success -> {
+                    succeeded = true
+                    data = networkResult.data
                 }
+
+                is NetworkResult.Error -> errorMessage = networkResult.message
+                is NetworkResult.Loading -> Unit
             }
+        }
+
+        val isNotificationOn = notificationAvailabilityUseCase().first()
+        if (succeeded) {
+            if (isNotificationOn) {
+                onWeatherFetchedSuccessful(data)
+                data?.alertMessage?.let { showNotification(applicationContext, "ALERT", it) }
+            }
+        } else if (isNotificationOn && runAttemptCount >= MAX_RETRIES) {
+            onError(errorMessage)
+        }
+        return succeeded
     }
 
     private fun onWeatherFetchedSuccessful(weatherItem: WeatherItem?) {

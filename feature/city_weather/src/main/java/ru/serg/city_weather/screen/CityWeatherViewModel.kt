@@ -56,19 +56,21 @@ class CityWeatherViewModel @Inject constructor(
                 )
                     .asResult()
                     .collectLatest { networkResult ->
-                        when (networkResult) {
-                            is NetworkResult.Loading -> ScreenState.Loading
-                            is NetworkResult.Error -> ScreenState.Error(
-                                networkResult.message,
-                                networkResult.throwable
-                            )
-
-                            is NetworkResult.Success -> networkResult.data.let { weatherItem ->
-                                ScreenState.Success(
-                                    weatherItem
+                        uiState.emit(
+                            when (networkResult) {
+                                is NetworkResult.Loading -> ScreenState.Loading
+                                is NetworkResult.Error -> ScreenState.Error(
+                                    networkResult.message,
+                                    networkResult.throwable
                                 )
+
+                                is NetworkResult.Success -> networkResult.data.let { weatherItem ->
+                                    ScreenState.Success(
+                                        weatherItem
+                                    )
+                                }
                             }
-                        }
+                        )
                     }
             }
         }

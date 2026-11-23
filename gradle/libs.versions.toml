@@ -1,52 +1,52 @@
 [versions]
-activity-compose = "1.12.4"
+activity-compose = "1.13.0"
 androidx-material = "1.7.8"
-appcompat = "1.7.1"
-compose-bom = "2026.02.00"
-datastore-preferences = "1.2.0"
-firebaseBom = "34.9.0"
-glance = "1.1.1"
-gradle = "9.0.1"
-hilt-android = "2.59.1"
-hilt-navigation-compose = "1.3.0"
+appcompat = "1.8.0"
+compose-bom = "2026.11.01"
+datastore-preferences = "1.3.0"
+firebaseBom = "35.2.0"
+glance = "1.2.0"
+gradle = "9.5.2"
+hilt-android = "2.60.1"
+hilt-navigation-compose = "1.4.0"
 junit = "1.3.0"
-kotlin = "2.3.10"
-ksp = "2.3.6"
-kotlinx-datetime = "0.7.1"
-kotlinx-serialization-json = "1.10.0"
-kotlinxCoroutines = "1.10.2"
-ktor-client = "3.4.0"
-material = "1.13.0"
-material3 = "1.4.0"
-multidex = "2.0.1"
+kotlin = "2.4.21"
+ksp = "2.3.10"
+kotlinx-datetime = "0.8.0"
+kotlinx-serialization-json = "1.13.0"
+kotlinxCoroutines = "1.11.0"
+ktor-client = "3.6.1"
+material = "1.14.0"
+material3 = "1.5.0"
 permission-flow-android = "2.1.0"
-play-services-location = "21.3.0"
-room = "2.8.4"
+play-services-location = "21.4.0"
+room = "2.8.5"
 secretsGradlePlugin = "2.0.1"
-ui = "1.10.3"
-ui-test-junit4 = "1.10.3"
-work-runtime-ktx = "2.11.1"
+ui = "1.13.0"
+ui-test-junit4 = "1.13.0"
+work-runtime-ktx = "2.12.0"
 androidxTestCore = "1.7.0"
 androidxTestExt = "1.3.0"
 androidxTestRules = "1.7.0"
 androidxTestRunner = "1.7.0"
-androidxUiAutomator = "2.3.0"
+androidxUiAutomator = "2.4.1"
 androidxEspresso = "3.7.0"
 junit4 = "4.13.2"
 secrets = "2.0.1"
-annotationJvm = "1.9.1"
+annotationJvm = "1.11.0"
 turbine = "1.2.1"
 minSdk = "27"
-compileSdk = "36"
-targetSdk = "36"
+compileSdk = "37"
+compileSdkMinor = "1"
+targetSdk = "37"
 javaVersion = "18"
-firebase-plugin = "4.4.4"
-firebase-crashlytics = "3.0.6"
-lifecycleViewmodelSavedstate = "2.10.0"
-coreKtx = "1.17.0"
-material3Adaptive = "1.2.0"
-nav3Core = "1.0.1"
-lifecycleViewmodelNav3 = "2.10.0"
+firebase-plugin = "4.6.0"
+firebase-crashlytics = "3.0.8"
+lifecycleViewmodelSavedstate = "2.11.1"
+coreKtx = "1.19.1"
+material3Adaptive = "1.3.0"
+nav3Core = "1.2.2"
+lifecycleViewmodelNav3 = "2.11.1"
 
 [libraries]
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity-compose" }
@@ -60,7 +60,6 @@ androidx-hilt-compiler = { module = "androidx.hilt:hilt-compiler", version.ref =
 androidx-hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
 androidx-hilt-work = { module = "androidx.hilt:hilt-work", version.ref = "hilt-navigation-compose" }
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "junit" }
-androidx-multidex = { module = "androidx.multidex:multidex", version.ref = "multidex" }
 compose-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "androidx-material" }
 compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
 androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
@@ -129,7 +128,6 @@ android-library = { id = "com.android.library", version.ref = "gradle" }
 android-test = { id = "com.android.test", version.ref = "gradle" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-kotlin = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 gradle-build = { id = "com.android.tools.build.gradle", version.ref = "gradle" }
 compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
